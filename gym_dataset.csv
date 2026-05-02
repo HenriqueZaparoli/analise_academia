@@ -1,0 +1,1051 @@
+id,idade,genero,plano,frequencia_semana,meses_ativo,valor_mensal,cancelou
+1,56,Masculino,Trimestral,5,None,149.9,S
+2,46,masc,Anual,4,23,,S
+3,32,Feminino,mensal,0,34,,N
+4,60,,,None,9,"R$ 99,90",S
+5,25,F,Anual,2,24,,Sim
+6,38,,,5,8,99.9,S
+7,56,fem,Trimestral,2,7,,Sim
+8,36,Feminino,Trimestral,6,None,129.9,S
+9,40,,Trimestral,6,18,149.9,N
+10,28,Masculino,Mensal,-1,3,149.9,N
+11,28,F,,4,28,,Sim
+12,41,M,Anual,None,6,79.9,nao
+13,53,Feminino,Anual,10,21,79.9,N
+14,57,Masculino,Anuall,10,28,99.9,nao
+15,41,masc,Anuall,None,1,79.9,sim
+16,20,fem,Anuall,0,None,99.9,Sim
+17,39,F,Trimestral,4,21,"R$ 99,90",
+18,19,Feminino,Anual,2,35,99.9,N
+19,41,Feminino,,0,13,79.9,Não
+20,61,M,Trimestral,3,10,,sim
+21,47,M,Mensal,None,10,"R$ 99,90",nao
+22,55,masc,Anuall,2,13,79.9,N
+23,19,fem,Trimestral,10,-3,99.9,Sim
+24,38,masc,Trimestral,1,24,129.9,
+25,50,Masculino,Mensal,-1,2,149.9,S
+26,29,Masculino,mensal,10,22,79.9,
+27,39,masc,Anual,4,17,99.9,Não
+28,61,fem,,6,None,"R$ 99,90",nao
+29,42,masc,mensal,1,14,79.9,sim
+30,??,fem,Anuall,-1,10,79.9,
+31,44,fem,Trimestral,-1,35,149.9,Sim
+32,59,,Mensal,3,25,99.9,Não
+33,45,F,Mensal,3,3,129.9,Sim
+34,33,fem,Anual,5,17,"R$ 99,90",N
+35,32,M,mensal,10,12,99.9,S
+36,64,fem,Anual,10,24,"R$ 99,90",sim
+37,150,fem,Trimestral,10,29,79.9,Sim
+38,61,fem,Anual,5,25,149.9,nao
+39,20,,,0,None,149.9,N
+40,54,,Mensal,-1,26,,N
+41,150,Masculino,Mensal,1,1,129.9,sim
+42,24,,Anuall,4,20,149.9,N
+43,38,M,Anuall,-1,28,79.9,nao
+44,26,M,Trimestral,3,16,129.9,Sim
+45,56,,,2,17,99.9,sim
+46,35,masc,mensal,6,28,149.9,N
+47,21,F,Anual,5,12,129.9,N
+48,42,,Trimestral,None,27,79.9,nao
+49,31,fem,Anuall,2,30,,S
+50,-5,Feminino,Anual,4,34,"R$ 99,90",S
+51,26,F,Anuall,10,-3,"R$ 99,90",
+52,43,F,Anual,3,6,79.9,N
+53,19,M,mensal,3,7,79.9,Sim
+54,37,F,Trimestral,3,32,"R$ 99,90",sim
+55,45,,Anual,10,32,,N
+56,64,fem,,None,25,129.9,Não
+57,24,fem,Mensal,5,33,"R$ 99,90",sim
+58,61,Masculino,,2,7,79.9,
+59,25,fem,,10,12,149.9,S
+60,64,fem,Mensal,4,16,99.9,N
+61,52,M,,5,16,,nao
+62,31,fem,Anual,4,None,,Não
+63,34,Masculino,Anual,5,13,149.9,N
+64,53,Feminino,Anual,None,7,149.9,
+65,-5,,Mensal,6,None,79.9,Sim
+66,57,M,,4,9,"R$ 99,90",Não
+67,21,Feminino,Mensal,10,32,129.9,
+68,19,M,Anual,5,11,,N
+69,23,masc,,3,8,,Sim
+70,59,F,,-1,33,149.9,Não
+71,21,masc,Anuall,3,23,"R$ 99,90",Sim
+72,46,fem,Anuall,0,25,,Sim
+73,35,Feminino,mensal,6,8,129.9,Não
+74,43,fem,Trimestral,6,22,149.9,Não
+75,61,F,Anuall,3,4,129.9,Sim
+76,51,M,Mensal,2,3,"R$ 99,90",
+77,27,F,Anuall,None,29,,S
+78,53,Masculino,mensal,4,29,99.9,Não
+79,31,F,,10,34,,N
+80,48,Masculino,mensal,6,34,"R$ 99,90",sim
+81,,F,,3,28,,nao
+82,32,,,3,13,,Sim
+83,25,Masculino,Trimestral,None,15,79.9,Sim
+84,31,Feminino,Anuall,None,23,,nao
+85,40,fem,Mensal,1,26,,S
+86,57,fem,Mensal,1,4,129.9,nao
+87,38,masc,Anual,2,26,99.9,Não
+88,33,fem,,2,9,129.9,nao
+89,62,M,Mensal,0,5,129.9,Sim
+90,35,,Trimestral,2,32,149.9,nao
+91,64,F,,5,20,79.9,sim
+92,41,masc,Trimestral,None,11,129.9,N
+93,43,M,Mensal,10,15,"R$ 99,90",Não
+94,42,M,Mensal,5,32,"R$ 99,90",nao
+95,62,Masculino,Anual,4,28,,Sim
+96,58,fem,Mensal,3,22,149.9,
+97,46,Feminino,,2,17,79.9,N
+98,32,Feminino,,3,26,79.9,Não
+99,62,masc,,6,7,,Sim
+100,18,,Anual,0,26,"R$ 99,90",S
+101,42,Feminino,Anual,6,25,99.9,sim
+102,24,F,Mensal,0,10,149.9,S
+103,26,Feminino,mensal,1,19,,sim
+104,41,masc,mensal,3,11,149.9,nao
+105,18,Feminino,Anual,0,13,"R$ 99,90",Não
+106,61,F,Mensal,-1,8,"R$ 99,90",nao
+107,25,Masculino,mensal,5,4,99.9,sim
+108,41,,Mensal,0,31,99.9,sim
+109,28,masc,Mensal,0,28,79.9,sim
+110,150,Masculino,Mensal,5,11,149.9,N
+111,34,Masculino,Anuall,3,1,149.9,Sim
+112,25,Masculino,,3,24,"R$ 99,90",Não
+113,52,M,Mensal,5,31,79.9,nao
+114,52,,Anuall,6,26,,nao
+115,50,fem,Anual,-1,5,149.9,S
+116,22,,mensal,10,20,79.9,sim
+117,59,M,,4,11,79.9,
+118,56,fem,mensal,-1,33,"R$ 99,90",sim
+119,58,,,3,27,79.9,sim
+120,45,Masculino,mensal,10,34,99.9,
+121,24,masc,,1,15,99.9,nao
+122,26,fem,mensal,2,32,129.9,S
+123,25,F,mensal,0,21,"R$ 99,90",Sim
+124,29,F,mensal,5,5,,
+125,51,Feminino,mensal,5,6,129.9,N
+126,50,fem,Anual,0,22,99.9,Não
+127,,masc,Mensal,2,18,129.9,
+128,40,M,Trimestral,4,14,"R$ 99,90",Sim
+129,41,Masculino,Anuall,2,10,"R$ 99,90",nao
+130,54,Feminino,Trimestral,10,13,79.9,N
+131,52,F,Trimestral,2,31,149.9,N
+132,61,M,,10,30,79.9,N
+133,57,M,Mensal,2,3,"R$ 99,90",sim
+134,39,Masculino,,4,30,99.9,Não
+135,44,fem,Mensal,4,6,,nao
+136,52,F,Mensal,3,29,99.9,nao
+137,18,masc,mensal,0,8,79.9,N
+138,52,M,Anual,4,33,,nao
+139,54,Masculino,mensal,10,17,"R$ 99,90",Não
+140,64,masc,Anual,4,11,99.9,Não
+141,31,fem,,3,13,"R$ 99,90",S
+142,20,F,Anual,5,11,,
+143,18,fem,,10,31,,
+144,22,M,Trimestral,3,28,99.9,S
+145,43,masc,Trimestral,6,6,"R$ 99,90",Sim
+146,31,masc,Anual,6,16,129.9,
+147,56,masc,Anual,1,4,"R$ 99,90",Não
+148,44,M,,2,35,,Não
+149,26,M,mensal,0,26,"R$ 99,90",
+150,32,fem,,None,12,79.9,Não
+151,32,Feminino,mensal,-1,11,129.9,S
+152,43,fem,Trimestral,3,-3,149.9,N
+153,59,F,Mensal,5,25,79.9,N
+154,30,Masculino,Anual,-1,18,149.9,nao
+155,150,masc,mensal,5,19,99.9,N
+156,49,Feminino,,-1,23,149.9,sim
+157,56,Masculino,Trimestral,3,18,"R$ 99,90",S
+158,??,Feminino,mensal,None,26,149.9,Não
+159,49,,,-1,6,,
+160,21,fem,Anual,3,4,79.9,N
+161,47,M,Anual,4,29,79.9,S
+162,54,masc,Anuall,None,34,149.9,N
+163,40,fem,Mensal,10,17,79.9,Sim
+164,56,Masculino,Anuall,5,16,,Não
+165,62,,Trimestral,6,2,79.9,Sim
+166,32,,mensal,2,34,149.9,Não
+167,60,,Trimestral,6,8,129.9,S
+168,46,Masculino,,None,13,129.9,nao
+169,53,Masculino,Anual,10,8,99.9,N
+170,30,Masculino,Anuall,5,30,79.9,N
+171,49,Masculino,Anuall,10,32,149.9,sim
+172,24,,Anuall,-1,None,79.9,
+173,150,,Trimestral,5,30,"R$ 99,90",Sim
+174,39,Feminino,Anual,-1,1,,N
+175,45,fem,mensal,3,17,79.9,S
+176,19,masc,,None,20,79.9,nao
+177,59,M,mensal,3,24,129.9,
+178,62,,Trimestral,1,22,,S
+179,23,M,,10,29,149.9,Sim
+180,45,fem,Anuall,-1,22,79.9,sim
+181,45,fem,Mensal,4,9,129.9,N
+182,61,M,Trimestral,3,-3,99.9,S
+183,61,,Trimestral,1,10,,
+184,37,M,Anual,0,None,129.9,Não
+185,47,Feminino,mensal,6,-3,129.9,nao
+186,28,F,Trimestral,5,28,129.9,
+187,45,,Trimestral,1,28,79.9,S
+188,42,,Anuall,None,21,79.9,nao
+189,56,masc,Anuall,3,24,99.9,N
+190,50,Masculino,,None,2,"R$ 99,90",Não
+191,18,F,Mensal,6,8,"R$ 99,90",sim
+192,44,fem,Anual,4,27,"R$ 99,90",
+193,30,,Mensal,10,22,,sim
+194,58,M,,10,-3,,Não
+195,20,F,Anuall,None,27,99.9,nao
+196,56,masc,mensal,-1,29,,N
+197,23,fem,Anuall,4,3,"R$ 99,90",S
+198,25,Masculino,Anual,10,13,"R$ 99,90",Não
+199,44,Masculino,Anuall,4,10,129.9,Sim
+200,26,masc,Anual,1,None,,nao
+201,54,masc,Anual,4,9,79.9,sim
+202,50,M,Anual,2,27,79.9,
+203,150,,,6,34,129.9,Não
+204,59,Masculino,Anual,10,1,129.9,sim
+205,61,fem,Anual,4,32,129.9,nao
+206,41,F,mensal,None,25,79.9,sim
+207,32,fem,Mensal,0,29,"R$ 99,90",Não
+208,49,Feminino,Trimestral,2,7,129.9,nao
+209,49,Feminino,Mensal,2,3,99.9,Sim
+210,41,masc,Anual,-1,20,129.9,Não
+211,58,M,mensal,4,20,149.9,S
+212,??,Feminino,Anuall,-1,30,129.9,N
+213,??,Masculino,mensal,-1,35,79.9,Não
+214,29,fem,Anual,0,35,,nao
+215,56,fem,mensal,1,27,129.9,
+216,19,masc,mensal,4,26,,N
+217,20,,Anual,3,14,149.9,Não
+218,??,,,10,17,99.9,Sim
+219,54,F,mensal,-1,18,,
+220,??,masc,Trimestral,6,29,"R$ 99,90",Sim
+221,34,F,Trimestral,5,20,129.9,S
+222,??,,mensal,6,27,149.9,
+223,19,masc,,0,18,149.9,sim
+224,19,masc,Anuall,0,4,,
+225,45,masc,Anual,None,1,99.9,N
+226,40,,Trimestral,1,1,79.9,
+227,54,F,Anuall,10,26,129.9,nao
+228,49,F,mensal,-1,20,149.9,nao
+229,50,masc,Anuall,6,23,99.9,sim
+230,18,Feminino,Mensal,5,10,"R$ 99,90",
+231,36,M,Trimestral,0,11,149.9,Sim
+232,19,,mensal,0,5,99.9,Sim
+233,61,M,Anual,1,1,79.9,Não
+234,43,M,,5,17,79.9,S
+235,49,F,mensal,5,22,149.9,N
+236,23,F,Anual,1,34,149.9,S
+237,49,Feminino,,0,29,,
+238,21,M,,10,4,129.9,S
+239,28,M,mensal,4,5,99.9,Não
+240,34,masc,Anuall,4,11,149.9,S
+241,55,F,Anuall,1,21,129.9,sim
+242,41,M,,5,35,,Não
+243,22,fem,Anuall,-1,12,129.9,sim
+244,51,Feminino,Mensal,1,26,149.9,
+245,23,fem,,10,19,79.9,Não
+246,39,fem,,1,7,99.9,
+247,28,,Anual,2,7,99.9,
+248,,,Anuall,6,26,79.9,S
+249,33,Feminino,,5,5,149.9,sim
+250,50,fem,Mensal,None,21,99.9,
+251,26,M,Anual,None,14,149.9,sim
+252,23,F,mensal,5,4,,sim
+253,33,Feminino,,10,23,149.9,Não
+254,46,masc,Mensal,2,20,129.9,nao
+255,20,fem,Trimestral,2,15,79.9,S
+256,37,Feminino,Mensal,0,29,149.9,
+257,53,Masculino,Mensal,6,8,,sim
+258,36,Masculino,Anual,4,19,"R$ 99,90",N
+259,43,,mensal,3,28,79.9,nao
+260,20,F,Trimestral,10,27,99.9,
+261,36,M,Anuall,3,4,129.9,N
+262,37,F,Anuall,3,15,99.9,S
+263,49,F,Mensal,5,35,,S
+264,24,F,Anual,None,-3,,sim
+265,58,F,Anual,None,1,99.9,sim
+266,50,masc,Anuall,4,3,79.9,
+267,57,masc,Trimestral,5,24,99.9,Não
+268,56,,mensal,3,27,149.9,nao
+269,35,Feminino,Trimestral,-1,None,99.9,
+270,57,Masculino,,None,34,129.9,nao
+271,18,F,,10,29,129.9,sim
+272,28,,mensal,10,24,"R$ 99,90",S
+273,45,Feminino,Anuall,0,24,129.9,sim
+274,42,Masculino,mensal,1,4,99.9,S
+275,-5,fem,Anual,-1,3,129.9,
+276,40,M,,None,34,79.9,S
+277,48,masc,Mensal,2,23,129.9,sim
+278,47,fem,Mensal,None,23,149.9,Sim
+279,59,Masculino,Anuall,0,5,79.9,nao
+280,52,fem,Anual,10,31,"R$ 99,90",N
+281,24,M,Trimestral,3,6,149.9,S
+282,33,,Anual,2,-3,99.9,S
+283,43,Masculino,Mensal,5,10,99.9,Sim
+284,,fem,Mensal,6,7,99.9,
+285,??,masc,,3,21,149.9,
+286,19,masc,Anual,6,20,149.9,
+287,18,Feminino,Anual,-1,3,149.9,N
+288,,fem,Mensal,1,22,79.9,Não
+289,29,F,Trimestral,2,4,,Sim
+290,22,fem,Anuall,4,28,79.9,N
+291,54,,Anuall,2,12,99.9,Sim
+292,49,Masculino,Anual,None,None,,S
+293,26,Masculino,Anuall,10,5,129.9,nao
+294,58,,Mensal,None,13,99.9,Sim
+295,52,fem,Mensal,None,23,"R$ 99,90",Não
+296,36,,Anual,-1,30,79.9,sim
+297,,M,Anual,3,-3,149.9,N
+298,33,,,4,25,79.9,Sim
+299,20,masc,Anual,4,27,149.9,Sim
+300,37,,Trimestral,None,14,,Não
+301,41,Masculino,Anuall,6,None,"R$ 99,90",nao
+302,50,masc,Anual,-1,16,,Sim
+303,41,Masculino,mensal,None,22,"R$ 99,90",Sim
+304,28,Feminino,,1,21,79.9,nao
+305,??,F,mensal,10,21,149.9,Não
+306,25,Masculino,Mensal,3,8,,N
+307,53,masc,Anuall,5,16,"R$ 99,90",N
+308,55,Feminino,Anual,1,31,99.9,Sim
+309,57,Masculino,mensal,6,10,99.9,nao
+310,37,M,Anuall,2,32,,Sim
+311,52,,Mensal,2,34,149.9,
+312,,F,Trimestral,1,9,,sim
+313,42,Masculino,,None,17,79.9,N
+314,52,Feminino,Anuall,5,11,"R$ 99,90",
+315,42,M,Anuall,0,32,79.9,S
+316,46,fem,Trimestral,0,10,99.9,sim
+317,35,Feminino,Anuall,6,22,"R$ 99,90",Sim
+318,63,,Mensal,None,17,,Não
+319,35,Feminino,Mensal,4,4,79.9,N
+320,19,M,Trimestral,4,25,129.9,S
+321,52,Feminino,,3,21,149.9,sim
+322,33,M,Anual,5,-3,149.9,N
+323,58,Masculino,mensal,5,1,129.9,nao
+324,53,M,Anual,2,25,99.9,Não
+325,50,M,Anuall,-1,None,"R$ 99,90",sim
+326,21,F,mensal,6,17,149.9,nao
+327,50,M,Trimestral,0,24,129.9,
+328,31,M,Trimestral,6,2,,Sim
+329,38,fem,,4,15,129.9,nao
+330,,Masculino,mensal,4,32,99.9,sim
+331,37,,Mensal,1,6,99.9,sim
+332,25,F,mensal,3,1,79.9,
+333,24,fem,Anuall,5,23,149.9,Sim
+334,20,masc,Mensal,10,17,79.9,nao
+335,34,Masculino,Trimestral,6,34,129.9,nao
+336,50,Masculino,mensal,4,29,"R$ 99,90",Sim
+337,,masc,Anual,-1,9,"R$ 99,90",nao
+338,29,,,2,13,99.9,N
+339,150,M,Anual,0,6,"R$ 99,90",Sim
+340,39,fem,,3,6,"R$ 99,90",Não
+341,39,Feminino,Anuall,-1,20,"R$ 99,90",sim
+342,63,F,Anual,3,3,129.9,Não
+343,47,Feminino,mensal,1,17,"R$ 99,90",N
+344,55,masc,mensal,10,12,,
+345,55,Masculino,Anual,4,1,"R$ 99,90",N
+346,62,,mensal,2,17,"R$ 99,90",S
+347,150,Masculino,Anuall,-1,3,79.9,S
+348,25,F,Mensal,3,26,129.9,S
+349,44,Masculino,Anuall,5,15,99.9,Sim
+350,44,Masculino,,1,None,79.9,nao
+351,51,F,Anuall,5,32,149.9,N
+352,38,fem,,2,32,129.9,Não
+353,47,fem,mensal,-1,4,,
+354,50,F,Mensal,1,18,129.9,Não
+355,45,,mensal,-1,19,149.9,Não
+356,64,masc,Trimestral,4,35,149.9,Não
+357,50,Masculino,mensal,None,14,149.9,
+358,22,,,1,33,99.9,S
+359,,Masculino,mensal,5,14,"R$ 99,90",Não
+360,36,masc,mensal,2,34,129.9,
+361,21,fem,Mensal,10,4,"R$ 99,90",
+362,52,,mensal,4,24,"R$ 99,90",nao
+363,??,M,Mensal,None,29,,
+364,34,M,Anual,10,19,149.9,S
+365,61,M,Trimestral,0,6,99.9,Não
+366,45,fem,Mensal,4,33,,
+367,47,fem,,2,19,79.9,Sim
+368,46,masc,Anual,3,1,99.9,
+369,63,Masculino,Mensal,1,5,"R$ 99,90",sim
+370,23,masc,Mensal,-1,27,99.9,sim
+371,52,masc,Trimestral,2,16,149.9,sim
+372,58,fem,,1,6,79.9,
+373,54,M,Anuall,10,13,149.9,S
+374,41,Feminino,Anuall,-1,35,79.9,Não
+375,46,Masculino,Mensal,6,19,,N
+376,??,fem,mensal,5,12,"R$ 99,90",N
+377,63,M,,0,16,79.9,N
+378,48,,Anual,4,10,79.9,S
+379,52,Feminino,mensal,2,25,79.9,nao
+380,50,Feminino,mensal,0,20,99.9,Sim
+381,38,fem,,3,31,,Sim
+382,49,F,Mensal,1,4,99.9,sim
+383,40,Masculino,Mensal,1,23,"R$ 99,90",sim
+384,50,Feminino,Mensal,2,2,79.9,
+385,20,fem,Mensal,None,22,,N
+386,35,fem,Anuall,None,-3,,
+387,42,M,Mensal,6,8,129.9,N
+388,59,,Anuall,5,7,"R$ 99,90",sim
+389,48,F,Anuall,-1,14,,Não
+390,20,Masculino,Mensal,3,3,79.9,nao
+391,57,masc,Trimestral,0,16,79.9,
+392,63,,Anual,None,19,,nao
+393,41,,mensal,6,18,99.9,nao
+394,-5,M,Anuall,6,16,"R$ 99,90",nao
+395,49,Feminino,,2,8,79.9,sim
+396,64,Feminino,,3,33,,Sim
+397,39,M,Anual,10,12,79.9,sim
+398,40,fem,,-1,11,,nao
+399,19,Feminino,Trimestral,5,5,"R$ 99,90",sim
+400,44,F,,4,27,,nao
+401,59,Masculino,mensal,2,12,129.9,S
+402,19,,mensal,-1,17,,N
+403,43,,Anuall,4,6,,Sim
+404,34,F,Mensal,4,33,"R$ 99,90",S
+405,57,Feminino,Trimestral,3,5,,Não
+406,50,,Anuall,3,28,"R$ 99,90",sim
+407,26,masc,Trimestral,0,14,129.9,Não
+408,60,Masculino,Mensal,6,5,"R$ 99,90",
+409,,Masculino,,-1,33,79.9,sim
+410,56,,,2,19,"R$ 99,90",N
+411,46,M,Mensal,1,22,129.9,S
+412,59,,Anuall,2,5,149.9,N
+413,43,M,Mensal,0,2,,
+414,52,,Anual,5,30,"R$ 99,90",nao
+415,-5,masc,mensal,6,4,,N
+416,42,fem,Anuall,1,33,99.9,N
+417,41,Masculino,Trimestral,None,13,79.9,nao
+418,30,,Anual,5,20,79.9,sim
+419,24,masc,Anuall,3,7,99.9,nao
+420,53,M,Mensal,4,15,99.9,S
+421,62,M,Mensal,None,23,"R$ 99,90",N
+422,37,Masculino,Mensal,2,14,99.9,nao
+423,18,F,Mensal,2,23,149.9,
+424,25,,Trimestral,3,19,,
+425,63,Feminino,Anual,0,29,,N
+426,33,M,,-1,20,129.9,S
+427,31,fem,mensal,None,29,99.9,Não
+428,29,fem,Trimestral,None,24,99.9,S
+429,150,M,Trimestral,10,18,149.9,Sim
+430,40,F,,5,10,79.9,Sim
+431,32,F,,6,8,79.9,Sim
+432,45,masc,mensal,5,26,,N
+433,51,fem,mensal,-1,29,,
+434,19,masc,,2,10,"R$ 99,90",sim
+435,49,fem,Mensal,2,17,149.9,
+436,40,,Trimestral,2,2,129.9,sim
+437,39,,Anuall,10,6,129.9,sim
+438,150,Feminino,mensal,2,5,149.9,
+439,42,,mensal,-1,28,129.9,N
+440,39,Feminino,,3,5,79.9,S
+441,39,,Anual,6,18,129.9,sim
+442,??,Masculino,Anuall,-1,26,129.9,Não
+443,59,,Anuall,6,20,149.9,
+444,23,masc,mensal,-1,27,149.9,
+445,32,M,Mensal,2,12,129.9,Sim
+446,60,masc,Anual,3,7,99.9,S
+447,54,M,Anuall,None,3,149.9,Sim
+448,50,F,mensal,5,10,"R$ 99,90",
+449,25,masc,Anuall,4,34,"R$ 99,90",
+450,61,F,Anual,3,25,79.9,sim
+451,61,Feminino,Anual,None,35,129.9,S
+452,22,Feminino,Trimestral,0,16,99.9,nao
+453,56,Masculino,,-1,2,79.9,Não
+454,21,,,0,24,129.9,sim
+455,23,masc,mensal,None,10,149.9,
+456,62,F,Anual,3,22,"R$ 99,90",sim
+457,49,M,Trimestral,-1,26,,Não
+458,47,Feminino,Trimestral,4,27,99.9,
+459,64,,Anuall,2,29,,Não
+460,52,Feminino,Anuall,-1,20,"R$ 99,90",nao
+461,57,M,Trimestral,-1,27,,sim
+462,33,,Anuall,3,20,149.9,N
+463,30,,Anual,3,19,129.9,sim
+464,-5,F,Mensal,None,20,149.9,Sim
+465,59,F,Anual,1,35,,S
+466,47,masc,Trimestral,-1,2,149.9,S
+467,36,masc,Trimestral,5,30,"R$ 99,90",Sim
+468,34,fem,Anual,-1,34,99.9,
+469,36,fem,Anuall,None,22,149.9,S
+470,45,Masculino,Anuall,6,3,"R$ 99,90",Não
+471,43,Feminino,,0,6,99.9,S
+472,54,masc,Trimestral,2,15,129.9,S
+473,43,F,mensal,1,27,,Sim
+474,40,M,,4,10,129.9,
+475,26,F,Anuall,4,9,79.9,nao
+476,29,Feminino,Anual,4,33,"R$ 99,90",S
+477,18,fem,Anuall,3,32,99.9,N
+478,18,F,Anual,4,6,149.9,S
+479,64,Masculino,,2,None,129.9,nao
+480,51,Feminino,Trimestral,0,2,99.9,Sim
+481,49,fem,Anuall,4,29,"R$ 99,90",nao
+482,,M,Anual,-1,4,79.9,Sim
+483,42,fem,Trimestral,-1,1,129.9,Não
+484,57,,mensal,3,19,,Sim
+485,62,Masculino,Anual,2,26,99.9,Não
+486,18,Feminino,,0,25,,Não
+487,33,M,mensal,1,10,99.9,Sim
+488,56,Masculino,mensal,None,15,99.9,N
+489,22,fem,Mensal,0,22,"R$ 99,90",sim
+490,39,Masculino,Anuall,None,21,"R$ 99,90",Sim
+491,46,Feminino,Anual,6,22,"R$ 99,90",S
+492,20,masc,mensal,None,None,149.9,N
+493,29,Masculino,Mensal,5,34,99.9,N
+494,43,,,-1,30,129.9,S
+495,33,Masculino,Trimestral,2,25,,sim
+496,150,fem,Anual,10,28,"R$ 99,90",N
+497,54,fem,mensal,3,1,"R$ 99,90",Não
+498,39,M,Anuall,5,4,,sim
+499,46,fem,Mensal,None,7,,
+500,31,F,mensal,4,9,99.9,S
+501,45,Feminino,Anuall,2,None,"R$ 99,90",sim
+502,22,Feminino,mensal,5,19,,Sim
+503,64,masc,Anual,3,1,149.9,sim
+504,??,masc,Anual,-1,10,149.9,Não
+505,47,Feminino,Anual,2,None,"R$ 99,90",Sim
+506,63,,,3,9,,nao
+507,22,masc,,6,32,99.9,S
+508,29,M,Mensal,6,32,99.9,S
+509,33,fem,Anual,3,6,99.9,sim
+510,43,Feminino,Anuall,5,17,79.9,N
+511,43,masc,mensal,2,10,"R$ 99,90",Sim
+512,,Feminino,Trimestral,5,27,99.9,nao
+513,38,F,Anuall,1,35,149.9,Sim
+514,56,Masculino,,None,21,,S
+515,53,fem,,1,25,129.9,Sim
+516,50,Feminino,Anuall,6,28,129.9,nao
+517,47,Masculino,,-1,15,99.9,N
+518,54,masc,Anual,0,4,129.9,sim
+519,40,Masculino,Mensal,None,29,129.9,Não
+520,27,fem,mensal,6,9,79.9,Sim
+521,22,Feminino,Mensal,5,27,149.9,Não
+522,53,F,mensal,5,26,149.9,S
+523,51,,mensal,5,19,79.9,sim
+524,48,masc,Mensal,-1,28,79.9,
+525,27,Feminino,Anuall,1,17,129.9,sim
+526,36,fem,mensal,0,20,"R$ 99,90",Sim
+527,49,masc,Mensal,5,23,,N
+528,18,M,mensal,10,32,,sim
+529,22,Masculino,Trimestral,None,33,129.9,Sim
+530,62,,Anuall,2,5,,Sim
+531,21,fem,Anual,10,34,79.9,Não
+532,33,M,mensal,0,11,149.9,sim
+533,41,Feminino,Trimestral,-1,3,,Sim
+534,33,F,Anual,0,33,129.9,Não
+535,19,masc,Anual,2,11,"R$ 99,90",nao
+536,??,Masculino,mensal,None,16,129.9,
+537,45,masc,Mensal,2,18,99.9,Não
+538,49,,mensal,3,30,129.9,Não
+539,44,Feminino,Trimestral,None,10,79.9,Sim
+540,37,masc,Anual,0,18,149.9,S
+541,41,Masculino,mensal,5,19,149.9,S
+542,29,Feminino,Mensal,0,None,,N
+543,-5,masc,mensal,0,13,79.9,S
+544,52,F,Anuall,None,3,99.9,Não
+545,50,fem,Mensal,3,10,79.9,N
+546,50,Feminino,Trimestral,0,1,129.9,Sim
+547,150,fem,Anual,10,27,79.9,sim
+548,60,Feminino,mensal,6,8,79.9,
+549,54,F,Mensal,4,17,99.9,
+550,29,fem,Anuall,4,9,129.9,Não
+551,20,M,Mensal,0,6,"R$ 99,90",Não
+552,18,Masculino,,10,25,"R$ 99,90",N
+553,50,M,Anuall,5,28,149.9,Sim
+554,57,masc,Trimestral,-1,33,,nao
+555,27,F,Anual,-1,-3,79.9,Não
+556,60,M,Trimestral,None,9,149.9,nao
+557,61,Feminino,mensal,4,18,99.9,nao
+558,46,masc,Mensal,0,21,"R$ 99,90",S
+559,30,masc,,-1,2,79.9,Sim
+560,29,M,Anuall,0,None,99.9,
+561,48,M,Anuall,None,-3,,
+562,63,F,Mensal,4,15,99.9,nao
+563,19,Masculino,,2,28,79.9,
+564,150,M,Mensal,6,18,,Sim
+565,-5,,mensal,6,34,99.9,S
+566,52,M,Trimestral,-1,22,,Sim
+567,40,fem,Anuall,6,11,79.9,Não
+568,34,Feminino,mensal,2,13,79.9,nao
+569,43,,Trimestral,0,4,,Sim
+570,25,,mensal,None,22,129.9,
+571,46,fem,,2,7,149.9,sim
+572,43,fem,Anuall,None,24,99.9,Sim
+573,27,masc,Mensal,None,4,99.9,nao
+574,43,Masculino,Mensal,4,28,129.9,S
+575,51,Feminino,Trimestral,0,15,129.9,
+576,150,F,Anual,10,1,129.9,S
+577,58,,,6,3,"R$ 99,90",nao
+578,24,F,Trimestral,10,14,"R$ 99,90",
+579,21,M,Anual,4,1,,Não
+580,-5,M,mensal,None,21,"R$ 99,90",
+581,62,F,,-1,29,79.9,Não
+582,28,M,mensal,6,5,,S
+583,46,Masculino,Anuall,6,10,99.9,S
+584,53,fem,,0,28,149.9,nao
+585,42,M,Anual,3,21,79.9,Não
+586,38,masc,Anuall,1,7,99.9,S
+587,53,M,Mensal,1,3,99.9,Não
+588,27,Feminino,Anual,1,20,,S
+589,54,Masculino,Trimestral,3,19,129.9,
+590,26,Feminino,Mensal,0,35,129.9,Sim
+591,41,Feminino,Mensal,3,4,79.9,sim
+592,52,masc,Trimestral,1,5,129.9,
+593,??,Masculino,,4,1,99.9,N
+594,52,Masculino,Mensal,2,4,129.9,Sim
+595,,Masculino,Anual,None,12,"R$ 99,90",N
+596,53,Masculino,Anuall,3,27,129.9,S
+597,35,Masculino,Mensal,0,23,99.9,sim
+598,??,masc,Anual,0,25,,sim
+599,56,M,mensal,10,21,79.9,S
+600,49,Feminino,Anual,2,24,149.9,S
+601,41,Masculino,Anuall,-1,25,129.9,Não
+602,40,,Anual,6,32,99.9,S
+603,49,M,Trimestral,1,32,149.9,nao
+604,54,M,Anuall,-1,5,149.9,S
+605,29,Feminino,,10,None,"R$ 99,90",nao
+606,??,masc,mensal,1,16,149.9,S
+607,30,F,Trimestral,2,33,,Não
+608,40,F,,10,21,99.9,nao
+609,42,M,Anual,1,9,99.9,Sim
+610,52,fem,Anuall,2,6,129.9,nao
+611,58,fem,mensal,5,35,129.9,
+612,47,Feminino,Trimestral,-1,22,129.9,Não
+613,34,F,,-1,5,,N
+614,??,M,,6,23,149.9,nao
+615,37,masc,mensal,2,17,149.9,
+616,,F,Anual,3,12,"R$ 99,90",
+617,42,M,mensal,5,23,,
+618,39,M,,4,16,129.9,S
+619,30,Masculino,Mensal,1,3,79.9,
+620,36,masc,Trimestral,5,30,"R$ 99,90",S
+621,??,Masculino,mensal,2,22,79.9,N
+622,53,Feminino,,None,9,149.9,Não
+623,29,Masculino,Anual,1,29,"R$ 99,90",sim
+624,58,,,0,-3,"R$ 99,90",S
+625,36,Masculino,Anual,-1,23,99.9,
+626,29,,mensal,2,13,149.9,
+627,26,F,Anual,0,32,149.9,Sim
+628,24,fem,Anuall,6,23,,
+629,45,M,Anuall,10,17,"R$ 99,90",Não
+630,31,,Anuall,4,21,149.9,nao
+631,48,masc,Mensal,4,2,"R$ 99,90",nao
+632,36,Masculino,mensal,0,-3,,
+633,64,,,-1,6,,Sim
+634,33,masc,,6,18,99.9,S
+635,22,fem,Mensal,None,30,"R$ 99,90",Não
+636,52,fem,Anual,-1,22,149.9,Sim
+637,29,Masculino,Mensal,5,33,149.9,S
+638,42,Feminino,Anual,4,30,"R$ 99,90",Não
+639,38,Masculino,Anual,5,17,"R$ 99,90",
+640,53,F,Trimestral,1,32,"R$ 99,90",nao
+641,40,,,3,14,129.9,Não
+642,33,M,Anuall,2,10,149.9,
+643,56,Feminino,Anual,6,None,,N
+644,62,Masculino,Trimestral,-1,34,149.9,sim
+645,59,masc,,4,9,129.9,Não
+646,56,Feminino,Anuall,5,28,"R$ 99,90",sim
+647,31,,Anual,10,11,99.9,Não
+648,48,Feminino,Anual,1,14,"R$ 99,90",sim
+649,22,,Mensal,2,19,"R$ 99,90",N
+650,52,Masculino,Mensal,2,15,129.9,nao
+651,40,,,-1,28,149.9,S
+652,46,Feminino,Anuall,6,24,"R$ 99,90",sim
+653,60,masc,Anual,None,8,149.9,N
+654,28,fem,,10,9,79.9,sim
+655,35,Feminino,,-1,33,,nao
+656,64,,mensal,5,33,149.9,sim
+657,29,fem,Mensal,3,19,99.9,N
+658,26,,Anuall,0,3,,
+659,27,masc,Anual,None,10,99.9,N
+660,61,,,6,1,"R$ 99,90",Sim
+661,34,Masculino,Anual,1,29,,nao
+662,55,M,mensal,None,34,149.9,
+663,24,Feminino,Anuall,4,13,,Sim
+664,63,M,,6,1,"R$ 99,90",nao
+665,30,,Anual,3,34,129.9,
+666,57,masc,Mensal,4,29,99.9,sim
+667,59,Feminino,mensal,None,13,"R$ 99,90",
+668,26,,Anuall,0,29,129.9,N
+669,-5,fem,mensal,0,24,,Sim
+670,44,F,Mensal,3,26,,sim
+671,19,,Anuall,2,17,"R$ 99,90",N
+672,22,M,mensal,10,7,149.9,nao
+673,46,Feminino,Trimestral,1,13,,
+674,54,M,Mensal,2,5,149.9,N
+675,55,Feminino,Mensal,0,26,149.9,sim
+676,36,,Mensal,0,3,149.9,Sim
+677,25,Masculino,Trimestral,5,7,79.9,Sim
+678,,fem,Trimestral,4,1,129.9,
+679,62,,Anual,None,17,129.9,N
+680,18,M,,1,25,,sim
+681,39,F,mensal,3,3,,Não
+682,34,F,Anual,None,15,149.9,nao
+683,24,masc,mensal,5,29,79.9,nao
+684,42,Feminino,,0,32,149.9,sim
+685,62,M,Trimestral,3,26,79.9,Não
+686,21,masc,,0,16,149.9,Sim
+687,53,M,Trimestral,1,25,99.9,
+688,23,Feminino,,4,28,99.9,S
+689,48,,Anual,None,9,"R$ 99,90",S
+690,36,,Anuall,None,1,149.9,
+691,61,F,Anual,2,29,,sim
+692,56,,mensal,3,22,129.9,Não
+693,44,,Anual,10,16,"R$ 99,90",Não
+694,27,Masculino,Mensal,5,7,,nao
+695,43,F,mensal,10,14,99.9,Sim
+696,36,masc,,2,29,149.9,N
+697,56,fem,mensal,1,19,"R$ 99,90",Não
+698,20,Masculino,Anuall,5,19,149.9,
+699,62,masc,Trimestral,4,2,99.9,N
+700,30,Feminino,,10,15,"R$ 99,90",S
+701,-5,Masculino,mensal,4,3,99.9,N
+702,45,masc,,10,11,79.9,Sim
+703,37,Feminino,,4,30,99.9,
+704,45,F,,10,18,149.9,Sim
+705,25,fem,Trimestral,4,2,129.9,N
+706,58,Feminino,Anual,2,32,99.9,sim
+707,56,,,6,8,,Não
+708,18,M,Mensal,5,22,129.9,
+709,20,Feminino,Anuall,3,6,79.9,sim
+710,30,Feminino,Trimestral,1,12,"R$ 99,90",N
+711,45,fem,mensal,-1,None,"R$ 99,90",Não
+712,??,M,Trimestral,0,15,129.9,nao
+713,42,,mensal,3,28,"R$ 99,90",sim
+714,50,masc,Trimestral,0,18,99.9,sim
+715,55,masc,mensal,5,2,129.9,N
+716,23,Feminino,,3,13,149.9,S
+717,61,M,Anual,4,15,99.9,N
+718,62,M,mensal,4,20,99.9,sim
+719,49,,mensal,-1,29,99.9,Não
+720,62,fem,Mensal,0,29,149.9,S
+721,64,F,mensal,1,3,79.9,N
+722,38,masc,Mensal,5,19,,
+723,33,fem,Anuall,4,3,"R$ 99,90",N
+724,38,Masculino,,6,14,129.9,sim
+725,28,masc,Mensal,2,4,79.9,sim
+726,54,fem,Anual,2,11,129.9,nao
+727,53,masc,,10,31,"R$ 99,90",N
+728,52,F,Mensal,1,32,149.9,sim
+729,36,Masculino,,2,27,99.9,
+730,37,F,,10,30,99.9,Sim
+731,35,,,0,2,149.9,S
+732,64,Masculino,Anuall,4,9,79.9,Sim
+733,58,Feminino,Anual,4,28,79.9,S
+734,??,fem,Trimestral,6,31,129.9,
+735,31,Masculino,Trimestral,3,34,149.9,N
+736,32,,Mensal,2,15,79.9,nao
+737,48,,,0,25,149.9,sim
+738,18,F,Mensal,None,None,"R$ 99,90",sim
+739,20,masc,Anuall,2,8,99.9,sim
+740,33,Masculino,Anuall,1,9,99.9,N
+741,40,fem,mensal,3,-3,99.9,S
+742,28,Masculino,Anuall,2,32,149.9,
+743,29,M,mensal,0,17,149.9,sim
+744,27,masc,Anual,2,35,129.9,Sim
+745,49,fem,Mensal,1,-3,99.9,sim
+746,33,fem,Anual,None,19,129.9,N
+747,25,Feminino,Anuall,5,29,99.9,
+748,55,F,Anual,-1,7,129.9,nao
+749,29,Feminino,Anual,None,28,129.9,
+750,41,fem,Anual,10,9,"R$ 99,90",Sim
+751,45,masc,Anuall,2,28,129.9,sim
+752,25,Masculino,,4,6,149.9,sim
+753,45,Masculino,Anual,6,29,129.9,Não
+754,53,masc,mensal,4,17,99.9,S
+755,43,fem,Anuall,None,16,129.9,Sim
+756,25,,Anual,4,23,79.9,Não
+757,-5,Masculino,,0,31,,
+758,45,,Anuall,4,3,99.9,nao
+759,45,Masculino,Trimestral,3,21,79.9,S
+760,54,Masculino,,5,26,99.9,Sim
+761,58,F,mensal,2,None,149.9,sim
+762,53,F,Anual,4,-3,,
+763,44,M,Trimestral,1,22,,Sim
+764,34,Feminino,Trimestral,5,12,149.9,sim
+765,26,masc,Anuall,5,13,,S
+766,50,masc,Trimestral,4,11,149.9,sim
+767,37,masc,mensal,5,16,79.9,nao
+768,30,M,mensal,6,8,"R$ 99,90",
+769,45,F,Mensal,4,2,99.9,N
+770,,fem,mensal,0,30,149.9,sim
+771,46,,,None,30,99.9,nao
+772,30,,Trimestral,3,12,79.9,N
+773,63,fem,mensal,-1,10,"R$ 99,90",
+774,52,M,Anuall,10,11,79.9,S
+775,23,fem,Mensal,5,15,,S
+776,35,masc,Trimestral,0,16,99.9,
+777,150,Feminino,Mensal,2,17,"R$ 99,90",
+778,22,Masculino,Trimestral,2,26,,Sim
+779,64,,Anuall,10,2,"R$ 99,90",nao
+780,42,F,Mensal,3,12,,nao
+781,19,F,Anual,5,26,79.9,
+782,27,M,,6,23,149.9,Não
+783,47,F,,10,18,99.9,Não
+784,-5,masc,Trimestral,3,32,129.9,N
+785,62,,Anual,5,3,129.9,N
+786,22,fem,Mensal,0,3,79.9,Não
+787,50,masc,Anual,None,30,99.9,
+788,18,M,Anual,6,1,99.9,
+789,35,masc,Mensal,-1,30,79.9,N
+790,49,fem,Anuall,2,32,99.9,sim
+791,64,Feminino,Anual,1,28,149.9,
+792,??,M,Anual,0,21,79.9,Não
+793,28,Feminino,Anuall,2,13,149.9,nao
+794,38,Masculino,Anual,4,27,99.9,
+795,43,Feminino,Anual,1,None,79.9,
+796,42,Masculino,Anual,2,7,99.9,sim
+797,39,Masculino,,3,22,79.9,N
+798,44,Feminino,mensal,6,10,99.9,
+799,??,M,Anuall,2,15,149.9,S
+800,30,fem,Anual,-1,15,149.9,Sim
+801,50,masc,,None,4,99.9,Não
+802,51,masc,Anuall,3,32,79.9,S
+803,58,fem,Trimestral,0,23,129.9,N
+804,52,,Trimestral,0,6,149.9,nao
+805,18,,Anual,0,24,149.9,Sim
+806,38,Masculino,,0,20,,S
+807,,Masculino,,None,-3,129.9,Sim
+808,23,M,Anuall,2,20,99.9,Não
+809,45,F,Anuall,5,12,79.9,N
+810,34,Feminino,,2,33,,
+811,22,Masculino,Anuall,4,28,99.9,nao
+812,48,masc,,6,8,"R$ 99,90",N
+813,22,M,mensal,1,1,149.9,Sim
+814,55,Feminino,,5,-3,"R$ 99,90",S
+815,20,M,Trimestral,5,22,149.9,Não
+816,40,Feminino,Anuall,2,6,149.9,Não
+817,54,Feminino,,5,21,"R$ 99,90",N
+818,54,fem,,10,32,"R$ 99,90",
+819,27,Masculino,Anuall,10,35,99.9,S
+820,27,M,mensal,4,15,,
+821,36,M,mensal,1,5,,
+822,34,fem,Anuall,-1,6,"R$ 99,90",S
+823,38,masc,Mensal,None,25,99.9,Sim
+824,31,masc,Anuall,2,29,,N
+825,26,,Anuall,None,7,99.9,N
+826,63,Masculino,mensal,-1,13,99.9,sim
+827,18,Masculino,mensal,2,18,149.9,N
+828,150,F,Anuall,2,2,,Não
+829,62,fem,Anuall,1,8,,Sim
+830,30,masc,Anuall,None,11,149.9,S
+831,21,Feminino,mensal,10,33,"R$ 99,90",N
+832,18,M,Anuall,0,27,149.9,Sim
+833,??,Masculino,Anuall,None,20,,N
+834,57,M,Anual,6,12,,S
+835,49,M,Mensal,6,31,"R$ 99,90",nao
+836,51,F,Trimestral,2,27,149.9,S
+837,45,masc,Mensal,0,32,79.9,S
+838,48,Masculino,Anual,3,10,79.9,S
+839,25,M,Trimestral,-1,3,"R$ 99,90",N
+840,56,Masculino,Anuall,4,27,149.9,sim
+841,43,Feminino,Anual,0,35,149.9,S
+842,51,F,Anuall,4,31,99.9,Não
+843,20,Feminino,mensal,None,15,,Não
+844,-5,Masculino,,None,16,129.9,Sim
+845,29,,Anual,4,13,"R$ 99,90",sim
+846,18,Masculino,mensal,-1,35,129.9,Sim
+847,61,masc,Anual,0,11,129.9,Não
+848,22,M,Anual,3,21,"R$ 99,90",
+849,47,M,mensal,2,11,149.9,Não
+850,47,Feminino,Trimestral,1,30,"R$ 99,90",nao
+851,34,F,Mensal,None,35,129.9,S
+852,,,Anuall,6,22,,
+853,64,fem,Anual,-1,31,,Não
+854,40,M,Anuall,1,14,,N
+855,32,masc,,3,24,149.9,N
+856,54,Feminino,mensal,5,32,79.9,Sim
+857,38,Feminino,Anuall,2,None,"R$ 99,90",
+858,31,fem,mensal,None,32,,Sim
+859,19,masc,Anuall,2,15,"R$ 99,90",S
+860,28,F,Mensal,1,35,,S
+861,150,masc,Mensal,2,3,149.9,nao
+862,56,F,Mensal,5,16,79.9,sim
+863,55,masc,Mensal,1,5,79.9,Sim
+864,51,masc,Mensal,None,21,,S
+865,55,Masculino,Mensal,0,10,149.9,Sim
+866,-5,Feminino,mensal,6,19,99.9,S
+867,51,masc,Anual,1,25,"R$ 99,90",Não
+868,35,fem,Anuall,10,4,"R$ 99,90",Sim
+869,47,masc,Mensal,5,29,129.9,Não
+870,32,M,mensal,1,19,149.9,Sim
+871,44,Feminino,mensal,1,2,129.9,sim
+872,150,M,mensal,10,10,,nao
+873,51,Feminino,Anual,None,25,129.9,N
+874,55,M,Anuall,1,20,79.9,N
+875,50,masc,Anual,6,19,"R$ 99,90",N
+876,41,masc,Trimestral,2,23,129.9,Não
+877,32,Masculino,mensal,None,24,79.9,
+878,47,fem,Trimestral,6,11,149.9,S
+879,59,M,,None,34,129.9,N
+880,150,F,Mensal,6,28,,sim
+881,34,Masculino,Mensal,5,5,,N
+882,22,M,Anual,6,5,,Sim
+883,46,M,Anuall,4,21,"R$ 99,90",Não
+884,21,Masculino,Trimestral,6,12,129.9,
+885,27,masc,Anuall,0,4,149.9,Sim
+886,34,M,Anual,0,20,129.9,
+887,27,masc,Mensal,-1,25,"R$ 99,90",Sim
+888,34,Masculino,Anuall,4,14,79.9,Sim
+889,37,masc,Anuall,4,11,"R$ 99,90",nao
+890,41,Feminino,Mensal,2,32,,nao
+891,22,F,Trimestral,4,11,79.9,S
+892,51,,Mensal,2,18,,Não
+893,23,M,Anuall,-1,27,99.9,sim
+894,19,fem,Trimestral,-1,18,"R$ 99,90",sim
+895,30,F,Trimestral,5,23,"R$ 99,90",sim
+896,60,,Mensal,0,11,149.9,Sim
+897,60,masc,Anuall,6,21,129.9,nao
+898,,M,Anual,6,5,79.9,Não
+899,28,masc,Anuall,10,23,79.9,Sim
+900,150,Feminino,mensal,10,25,149.9,
+901,64,Masculino,,3,10,149.9,nao
+902,40,M,Anual,None,22,129.9,nao
+903,33,,Trimestral,5,19,,N
+904,48,,Anual,3,1,129.9,N
+905,28,Feminino,Trimestral,3,7,"R$ 99,90",Não
+906,33,Feminino,Trimestral,1,4,,
+907,25,M,Anual,1,1,99.9,Não
+908,21,masc,Trimestral,3,15,129.9,Não
+909,57,fem,Trimestral,4,12,149.9,Sim
+910,21,,mensal,None,22,,S
+911,42,,Anuall,5,22,129.9,Não
+912,20,Feminino,Anuall,3,17,79.9,N
+913,49,F,,6,29,99.9,S
+914,20,Feminino,,None,14,"R$ 99,90",Sim
+915,44,fem,mensal,1,20,79.9,S
+916,46,masc,,6,33,79.9,sim
+917,49,masc,Anual,1,15,99.9,
+918,-5,F,Mensal,1,12,"R$ 99,90",S
+919,150,,Mensal,None,20,149.9,Não
+920,36,Feminino,Mensal,1,30,,Sim
+921,38,masc,mensal,-1,3,"R$ 99,90",
+922,22,fem,mensal,0,28,129.9,Não
+923,35,M,Trimestral,-1,26,79.9,
+924,45,Masculino,Mensal,0,30,129.9,N
+925,59,Masculino,Anual,10,13,149.9,sim
+926,39,Masculino,,10,13,129.9,N
+927,38,,Anual,1,2,"R$ 99,90",Não
+928,23,Feminino,,5,-3,129.9,Não
+929,18,F,Mensal,5,2,149.9,Não
+930,22,masc,Mensal,0,None,149.9,nao
+931,58,M,Mensal,6,26,149.9,sim
+932,29,fem,mensal,None,11,"R$ 99,90",
+933,43,M,,1,8,149.9,Não
+934,63,fem,mensal,None,22,79.9,Não
+935,51,,mensal,-1,20,149.9,
+936,??,Feminino,Anuall,5,8,129.9,N
+937,31,Masculino,Anual,4,29,,N
+938,43,Feminino,Anual,-1,26,129.9,Não
+939,62,,Trimestral,-1,30,,Sim
+940,44,F,mensal,0,17,129.9,nao
+941,26,F,,2,20,"R$ 99,90",N
+942,43,,Anuall,-1,16,129.9,Sim
+943,64,fem,Anuall,1,7,"R$ 99,90",nao
+944,39,masc,Anual,3,16,"R$ 99,90",Não
+945,64,masc,mensal,3,27,149.9,sim
+946,47,fem,Trimestral,1,23,79.9,S
+947,60,F,mensal,2,24,,S
+948,,F,Mensal,2,9,149.9,Não
+949,34,F,mensal,0,35,149.9,N
+950,43,Feminino,Mensal,5,20,"R$ 99,90",Sim
+951,53,F,Mensal,None,-3,"R$ 99,90",sim
+952,18,M,Trimestral,2,17,,
+953,25,Masculino,,4,31,129.9,nao
+954,??,F,Anual,0,8,129.9,Não
+955,52,fem,mensal,10,15,149.9,sim
+956,32,Masculino,Mensal,6,31,99.9,sim
+957,64,Feminino,mensal,10,30,99.9,N
+958,39,fem,,0,20,129.9,nao
+959,31,Masculino,Anual,-1,12,99.9,sim
+960,43,fem,,None,17,129.9,N
+961,45,Feminino,Anual,6,30,"R$ 99,90",Sim
+962,40,M,Anuall,10,29,149.9,N
+963,31,Feminino,Anual,6,19,79.9,Sim
+964,41,Feminino,Trimestral,4,11,149.9,Sim
+965,19,fem,,4,34,129.9,
+966,62,,Mensal,4,7,129.9,
+967,43,masc,Anuall,0,34,149.9,sim
+968,31,F,Trimestral,None,20,,N
+969,150,F,mensal,0,24,129.9,
+970,24,M,,3,10,99.9,Sim
+971,20,M,Mensal,-1,32,99.9,
+972,64,F,Anual,-1,15,129.9,nao
+973,40,masc,Mensal,4,-3,129.9,sim
+974,63,F,mensal,3,20,,N
+975,60,,Anuall,2,3,99.9,N
+976,64,masc,Anuall,2,-3,129.9,S
+977,62,M,,4,8,129.9,N
+978,35,Masculino,Anuall,10,23,,sim
+979,55,fem,,0,11,,nao
+980,52,,,4,8,149.9,N
+981,150,,,5,29,,S
+982,32,M,Anual,6,30,79.9,sim
+983,42,M,Trimestral,-1,10,99.9,Sim
+984,54,Feminino,,2,28,149.9,Não
+985,45,,,1,None,79.9,Não
+986,27,Feminino,Trimestral,2,13,129.9,Sim
+987,56,Feminino,Mensal,-1,32,129.9,
+988,34,fem,,6,None,149.9,N
+989,56,Feminino,Anual,-1,-3,,Não
+990,39,masc,Anuall,1,26,129.9,
+991,43,F,Anuall,4,22,"R$ 99,90",Não
+992,61,Masculino,mensal,3,4,149.9,Sim
+993,42,M,mensal,1,31,79.9,N
+994,34,masc,Anuall,-1,18,149.9,N
+995,30,Masculino,Anuall,-1,24,99.9,
+996,37,,Anual,5,23,,Sim
+997,42,,Trimestral,5,22,,
+998,21,,mensal,None,2,149.9,N
+999,27,masc,Trimestral,5,31,129.9,N
+1000,20,masc,Anual,0,11,129.9,sim
+381,38,fem,,3,31,,Sim
+417,41,Masculino,Trimestral,None,13,79.9,nao
+303,41,Masculino,mensal,None,22,"R$ 99,90",Sim
+916,46,masc,,6,33,79.9,sim
+764,34,Feminino,Trimestral,5,12,149.9,sim
+363,??,M,Mensal,None,29,,
+245,23,fem,,10,19,79.9,Não
+980,52,,,4,8,149.9,N
+688,23,Feminino,,4,28,99.9,S
+584,53,fem,,0,28,149.9,nao
+317,35,Feminino,Anuall,6,22,"R$ 99,90",Sim
+860,28,F,Mensal,1,35,,S
+992,61,Masculino,mensal,3,4,149.9,Sim
+598,??,masc,Anual,0,25,,sim
+64,53,Feminino,Anual,None,7,149.9,
+673,46,Feminino,Trimestral,1,13,,
+995,30,Masculino,Anuall,-1,24,99.9,
+776,35,masc,Trimestral,0,16,99.9,
+979,55,fem,,0,11,,nao
+622,53,Feminino,,None,9,149.9,Não
+540,37,masc,Anual,0,18,149.9,S
+223,19,masc,,0,18,149.9,sim
+113,52,M,Mensal,5,31,79.9,nao
+217,20,,Anual,3,14,149.9,Não
+521,22,Feminino,Mensal,5,27,149.9,Não
+987,56,Feminino,Mensal,-1,32,129.9,
+342,63,F,Anual,3,3,129.9,Não
+370,23,masc,Mensal,-1,27,99.9,sim
+638,42,Feminino,Anual,4,30,"R$ 99,90",Não
+451,61,Feminino,Anual,None,35,129.9,S
+411,46,M,Mensal,1,22,129.9,S
+22,55,masc,Anuall,2,13,79.9,N
+449,25,masc,Anuall,4,34,"R$ 99,90",
+359,,Masculino,mensal,5,14,"R$ 99,90",Não
+506,63,,,3,9,,nao
+348,25,F,Mensal,3,26,129.9,S
+651,40,,,-1,28,149.9,S
+280,52,fem,Anual,10,31,"R$ 99,90",N
+53,19,M,mensal,3,7,79.9,Sim
+399,19,Feminino,Trimestral,5,5,"R$ 99,90",sim
+782,27,M,,6,23,149.9,Não
+536,??,Masculino,mensal,None,16,129.9,
+534,33,F,Anual,0,33,129.9,Não
+203,150,,,6,34,129.9,Não
+361,21,fem,Mensal,10,4,"R$ 99,90",
+744,27,masc,Anual,2,35,129.9,Sim
+595,,Masculino,Anual,None,12,"R$ 99,90",N
+808,23,M,Anuall,2,20,99.9,Não
+142,20,F,Anual,5,11,,
+243,22,fem,Anuall,-1,12,129.9,sim

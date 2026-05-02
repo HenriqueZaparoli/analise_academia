@@ -1,0 +1,1001 @@
+id,idade,frequencia_semana,meses_ativo,valor_mensal,genero_padronizado,plano_padronizado,cancelamento
+1,56,5,0,149.9,Masculino,Trimestral,Sim
+2,46,4,23,99.9,Masculino,Anual,Sim
+3,32,3,34,99.9,Feminino,Mensal,Não
+4,60,3,9,99.9,Não Informado,Não Informado,Sim
+5,25,2,24,99.9,Feminino,Anual,Sim
+6,38,5,8,99.9,Não Informado,Não Informado,Sim
+7,56,2,7,99.9,Feminino,Trimestral,Sim
+8,36,6,0,129.9,Feminino,Trimestral,Sim
+9,40,6,18,149.9,Não Informado,Trimestral,Não
+10,28,3,3,149.9,Masculino,Mensal,Não
+11,28,4,28,99.9,Feminino,Não Informado,Sim
+12,41,3,6,79.9,Masculino,Anual,Desconhecido
+13,53,3,21,79.9,Feminino,Anual,Não
+14,57,3,28,99.9,Masculino,Anual,Desconhecido
+15,41,3,1,79.9,Masculino,Anual,Sim
+16,20,3,0,99.9,Feminino,Anual,Sim
+17,39,4,21,99.9,Feminino,Trimestral,Desconhecido
+18,19,2,35,99.9,Feminino,Anual,Não
+19,41,3,13,79.9,Feminino,Não Informado,Não
+20,61,3,10,99.9,Masculino,Trimestral,Sim
+21,47,3,10,99.9,Masculino,Mensal,Desconhecido
+22,55,2,13,79.9,Masculino,Anual,Não
+23,19,3,0,99.9,Feminino,Trimestral,Sim
+24,38,1,24,129.9,Masculino,Trimestral,Desconhecido
+25,50,3,2,149.9,Masculino,Mensal,Sim
+26,29,3,22,79.9,Masculino,Mensal,Desconhecido
+27,39,4,17,99.9,Masculino,Anual,Não
+28,61,6,0,99.9,Feminino,Não Informado,Desconhecido
+29,42,1,14,79.9,Masculino,Mensal,Sim
+30,42,3,10,79.9,Feminino,Anual,Desconhecido
+31,44,3,35,149.9,Feminino,Trimestral,Sim
+32,59,3,25,99.9,Não Informado,Mensal,Não
+33,45,3,3,129.9,Feminino,Mensal,Sim
+34,33,5,17,99.9,Feminino,Anual,Não
+35,32,3,12,99.9,Masculino,Mensal,Sim
+36,64,3,24,99.9,Feminino,Anual,Sim
+37,42,3,29,79.9,Feminino,Trimestral,Sim
+38,61,5,25,149.9,Feminino,Anual,Desconhecido
+39,20,3,0,149.9,Não Informado,Não Informado,Não
+40,54,3,26,99.9,Não Informado,Mensal,Não
+41,42,1,1,129.9,Masculino,Mensal,Sim
+42,24,4,20,149.9,Não Informado,Anual,Não
+43,38,3,28,79.9,Masculino,Anual,Desconhecido
+44,26,3,16,129.9,Masculino,Trimestral,Sim
+45,56,2,17,99.9,Não Informado,Não Informado,Sim
+46,35,6,28,149.9,Masculino,Mensal,Não
+47,21,5,12,129.9,Feminino,Anual,Não
+48,42,3,27,79.9,Não Informado,Trimestral,Desconhecido
+49,31,2,30,99.9,Feminino,Anual,Sim
+50,42,4,34,99.9,Feminino,Anual,Sim
+51,26,3,0,99.9,Feminino,Anual,Desconhecido
+52,43,3,6,79.9,Feminino,Anual,Não
+53,19,3,7,79.9,Masculino,Mensal,Sim
+54,37,3,32,99.9,Feminino,Trimestral,Sim
+55,45,3,32,99.9,Não Informado,Anual,Não
+56,64,3,25,129.9,Feminino,Não Informado,Não
+57,24,5,33,99.9,Feminino,Mensal,Sim
+58,61,2,7,79.9,Masculino,Não Informado,Desconhecido
+59,25,3,12,149.9,Feminino,Não Informado,Sim
+60,64,4,16,99.9,Feminino,Mensal,Não
+61,52,5,16,99.9,Masculino,Não Informado,Desconhecido
+62,31,4,0,99.9,Feminino,Anual,Não
+63,34,5,13,149.9,Masculino,Anual,Não
+64,53,3,7,149.9,Feminino,Anual,Desconhecido
+65,42,6,0,79.9,Não Informado,Mensal,Sim
+66,57,4,9,99.9,Masculino,Não Informado,Não
+67,21,3,32,129.9,Feminino,Mensal,Desconhecido
+68,19,5,11,99.9,Masculino,Anual,Não
+69,23,3,8,99.9,Masculino,Não Informado,Sim
+70,59,3,33,149.9,Feminino,Não Informado,Não
+71,21,3,23,99.9,Masculino,Anual,Sim
+72,46,3,25,99.9,Feminino,Anual,Sim
+73,35,6,8,129.9,Feminino,Mensal,Não
+74,43,6,22,149.9,Feminino,Trimestral,Não
+75,61,3,4,129.9,Feminino,Anual,Sim
+76,51,2,3,99.9,Masculino,Mensal,Desconhecido
+77,27,3,29,99.9,Feminino,Anual,Sim
+78,53,4,29,99.9,Masculino,Mensal,Não
+79,31,3,34,99.9,Feminino,Não Informado,Não
+80,48,6,34,99.9,Masculino,Mensal,Sim
+81,42,3,28,99.9,Feminino,Não Informado,Desconhecido
+82,32,3,13,99.9,Não Informado,Não Informado,Sim
+83,25,3,15,79.9,Masculino,Trimestral,Sim
+84,31,3,23,99.9,Feminino,Anual,Desconhecido
+85,40,1,26,99.9,Feminino,Mensal,Sim
+86,57,1,4,129.9,Feminino,Mensal,Desconhecido
+87,38,2,26,99.9,Masculino,Anual,Não
+88,33,2,9,129.9,Feminino,Não Informado,Desconhecido
+89,62,3,5,129.9,Masculino,Mensal,Sim
+90,35,2,32,149.9,Não Informado,Trimestral,Desconhecido
+91,64,5,20,79.9,Feminino,Não Informado,Sim
+92,41,3,11,129.9,Masculino,Trimestral,Não
+93,43,3,15,99.9,Masculino,Mensal,Não
+94,42,5,32,99.9,Masculino,Mensal,Desconhecido
+95,62,4,28,99.9,Masculino,Anual,Sim
+96,58,3,22,149.9,Feminino,Mensal,Desconhecido
+97,46,2,17,79.9,Feminino,Não Informado,Não
+98,32,3,26,79.9,Feminino,Não Informado,Não
+99,62,6,7,99.9,Masculino,Não Informado,Sim
+100,18,3,26,99.9,Não Informado,Anual,Sim
+101,42,6,25,99.9,Feminino,Anual,Sim
+102,24,3,10,149.9,Feminino,Mensal,Sim
+103,26,1,19,99.9,Feminino,Mensal,Sim
+104,41,3,11,149.9,Masculino,Mensal,Desconhecido
+105,18,3,13,99.9,Feminino,Anual,Não
+106,61,3,8,99.9,Feminino,Mensal,Desconhecido
+107,25,5,4,99.9,Masculino,Mensal,Sim
+108,41,3,31,99.9,Não Informado,Mensal,Sim
+109,28,3,28,79.9,Masculino,Mensal,Sim
+110,42,5,11,149.9,Masculino,Mensal,Não
+111,34,3,1,149.9,Masculino,Anual,Sim
+112,25,3,24,99.9,Masculino,Não Informado,Não
+113,52,5,31,79.9,Masculino,Mensal,Desconhecido
+114,52,6,26,99.9,Não Informado,Anual,Desconhecido
+115,50,3,5,149.9,Feminino,Anual,Sim
+116,22,3,20,79.9,Não Informado,Mensal,Sim
+117,59,4,11,79.9,Masculino,Não Informado,Desconhecido
+118,56,3,33,99.9,Feminino,Mensal,Sim
+119,58,3,27,79.9,Não Informado,Não Informado,Sim
+120,45,3,34,99.9,Masculino,Mensal,Desconhecido
+121,24,1,15,99.9,Masculino,Não Informado,Desconhecido
+122,26,2,32,129.9,Feminino,Mensal,Sim
+123,25,3,21,99.9,Feminino,Mensal,Sim
+124,29,5,5,99.9,Feminino,Mensal,Desconhecido
+125,51,5,6,129.9,Feminino,Mensal,Não
+126,50,3,22,99.9,Feminino,Anual,Não
+127,42,2,18,129.9,Masculino,Mensal,Desconhecido
+128,40,4,14,99.9,Masculino,Trimestral,Sim
+129,41,2,10,99.9,Masculino,Anual,Desconhecido
+130,54,3,13,79.9,Feminino,Trimestral,Não
+131,52,2,31,149.9,Feminino,Trimestral,Não
+132,61,3,30,79.9,Masculino,Não Informado,Não
+133,57,2,3,99.9,Masculino,Mensal,Sim
+134,39,4,30,99.9,Masculino,Não Informado,Não
+135,44,4,6,99.9,Feminino,Mensal,Desconhecido
+136,52,3,29,99.9,Feminino,Mensal,Desconhecido
+137,18,3,8,79.9,Masculino,Mensal,Não
+138,52,4,33,99.9,Masculino,Anual,Desconhecido
+139,54,3,17,99.9,Masculino,Mensal,Não
+140,64,4,11,99.9,Masculino,Anual,Não
+141,31,3,13,99.9,Feminino,Não Informado,Sim
+142,20,5,11,99.9,Feminino,Anual,Desconhecido
+143,18,3,31,99.9,Feminino,Não Informado,Desconhecido
+144,22,3,28,99.9,Masculino,Trimestral,Sim
+145,43,6,6,99.9,Masculino,Trimestral,Sim
+146,31,6,16,129.9,Masculino,Anual,Desconhecido
+147,56,1,4,99.9,Masculino,Anual,Não
+148,44,2,35,99.9,Masculino,Não Informado,Não
+149,26,3,26,99.9,Masculino,Mensal,Desconhecido
+150,32,3,12,79.9,Feminino,Não Informado,Não
+151,32,3,11,129.9,Feminino,Mensal,Sim
+152,43,3,0,149.9,Feminino,Trimestral,Não
+153,59,5,25,79.9,Feminino,Mensal,Não
+154,30,3,18,149.9,Masculino,Anual,Desconhecido
+155,42,5,19,99.9,Masculino,Mensal,Não
+156,49,3,23,149.9,Feminino,Não Informado,Sim
+157,56,3,18,99.9,Masculino,Trimestral,Sim
+158,42,3,26,149.9,Feminino,Mensal,Não
+159,49,3,6,99.9,Não Informado,Não Informado,Desconhecido
+160,21,3,4,79.9,Feminino,Anual,Não
+161,47,4,29,79.9,Masculino,Anual,Sim
+162,54,3,34,149.9,Masculino,Anual,Não
+163,40,3,17,79.9,Feminino,Mensal,Sim
+164,56,5,16,99.9,Masculino,Anual,Não
+165,62,6,2,79.9,Não Informado,Trimestral,Sim
+166,32,2,34,149.9,Não Informado,Mensal,Não
+167,60,6,8,129.9,Não Informado,Trimestral,Sim
+168,46,3,13,129.9,Masculino,Não Informado,Desconhecido
+169,53,3,8,99.9,Masculino,Anual,Não
+170,30,5,30,79.9,Masculino,Anual,Não
+171,49,3,32,149.9,Masculino,Anual,Sim
+172,24,3,0,79.9,Não Informado,Anual,Desconhecido
+173,42,5,30,99.9,Não Informado,Trimestral,Sim
+174,39,3,1,99.9,Feminino,Anual,Não
+175,45,3,17,79.9,Feminino,Mensal,Sim
+176,19,3,20,79.9,Masculino,Não Informado,Desconhecido
+177,59,3,24,129.9,Masculino,Mensal,Desconhecido
+178,62,1,22,99.9,Não Informado,Trimestral,Sim
+179,23,3,29,149.9,Masculino,Não Informado,Sim
+180,45,3,22,79.9,Feminino,Anual,Sim
+181,45,4,9,129.9,Feminino,Mensal,Não
+182,61,3,0,99.9,Masculino,Trimestral,Sim
+183,61,1,10,99.9,Não Informado,Trimestral,Desconhecido
+184,37,3,0,129.9,Masculino,Anual,Não
+185,47,6,0,129.9,Feminino,Mensal,Desconhecido
+186,28,5,28,129.9,Feminino,Trimestral,Desconhecido
+187,45,1,28,79.9,Não Informado,Trimestral,Sim
+188,42,3,21,79.9,Não Informado,Anual,Desconhecido
+189,56,3,24,99.9,Masculino,Anual,Não
+190,50,3,2,99.9,Masculino,Não Informado,Não
+191,18,6,8,99.9,Feminino,Mensal,Sim
+192,44,4,27,99.9,Feminino,Anual,Desconhecido
+193,30,3,22,99.9,Não Informado,Mensal,Sim
+194,58,3,0,99.9,Masculino,Não Informado,Não
+195,20,3,27,99.9,Feminino,Anual,Desconhecido
+196,56,3,29,99.9,Masculino,Mensal,Não
+197,23,4,3,99.9,Feminino,Anual,Sim
+198,25,3,13,99.9,Masculino,Anual,Não
+199,44,4,10,129.9,Masculino,Anual,Sim
+200,26,1,0,99.9,Masculino,Anual,Desconhecido
+201,54,4,9,79.9,Masculino,Anual,Sim
+202,50,2,27,79.9,Masculino,Anual,Desconhecido
+203,42,6,34,129.9,Não Informado,Não Informado,Não
+204,59,3,1,129.9,Masculino,Anual,Sim
+205,61,4,32,129.9,Feminino,Anual,Desconhecido
+206,41,3,25,79.9,Feminino,Mensal,Sim
+207,32,3,29,99.9,Feminino,Mensal,Não
+208,49,2,7,129.9,Feminino,Trimestral,Desconhecido
+209,49,2,3,99.9,Feminino,Mensal,Sim
+210,41,3,20,129.9,Masculino,Anual,Não
+211,58,4,20,149.9,Masculino,Mensal,Sim
+212,42,3,30,129.9,Feminino,Anual,Não
+213,42,3,35,79.9,Masculino,Mensal,Não
+214,29,3,35,99.9,Feminino,Anual,Desconhecido
+215,56,1,27,129.9,Feminino,Mensal,Desconhecido
+216,19,4,26,99.9,Masculino,Mensal,Não
+217,20,3,14,149.9,Não Informado,Anual,Não
+218,42,3,17,99.9,Não Informado,Não Informado,Sim
+219,54,3,18,99.9,Feminino,Mensal,Desconhecido
+220,42,6,29,99.9,Masculino,Trimestral,Sim
+221,34,5,20,129.9,Feminino,Trimestral,Sim
+222,42,6,27,149.9,Não Informado,Mensal,Desconhecido
+223,19,3,18,149.9,Masculino,Não Informado,Sim
+224,19,3,4,99.9,Masculino,Anual,Desconhecido
+225,45,3,1,99.9,Masculino,Anual,Não
+226,40,1,1,79.9,Não Informado,Trimestral,Desconhecido
+227,54,3,26,129.9,Feminino,Anual,Desconhecido
+228,49,3,20,149.9,Feminino,Mensal,Desconhecido
+229,50,6,23,99.9,Masculino,Anual,Sim
+230,18,5,10,99.9,Feminino,Mensal,Desconhecido
+231,36,3,11,149.9,Masculino,Trimestral,Sim
+232,19,3,5,99.9,Não Informado,Mensal,Sim
+233,61,1,1,79.9,Masculino,Anual,Não
+234,43,5,17,79.9,Masculino,Não Informado,Sim
+235,49,5,22,149.9,Feminino,Mensal,Não
+236,23,1,34,149.9,Feminino,Anual,Sim
+237,49,3,29,99.9,Feminino,Não Informado,Desconhecido
+238,21,3,4,129.9,Masculino,Não Informado,Sim
+239,28,4,5,99.9,Masculino,Mensal,Não
+240,34,4,11,149.9,Masculino,Anual,Sim
+241,55,1,21,129.9,Feminino,Anual,Sim
+242,41,5,35,99.9,Masculino,Não Informado,Não
+243,22,3,12,129.9,Feminino,Anual,Sim
+244,51,1,26,149.9,Feminino,Mensal,Desconhecido
+245,23,3,19,79.9,Feminino,Não Informado,Não
+246,39,1,7,99.9,Feminino,Não Informado,Desconhecido
+247,28,2,7,99.9,Não Informado,Anual,Desconhecido
+248,42,6,26,79.9,Não Informado,Anual,Sim
+249,33,5,5,149.9,Feminino,Não Informado,Sim
+250,50,3,21,99.9,Feminino,Mensal,Desconhecido
+251,26,3,14,149.9,Masculino,Anual,Sim
+252,23,5,4,99.9,Feminino,Mensal,Sim
+253,33,3,23,149.9,Feminino,Não Informado,Não
+254,46,2,20,129.9,Masculino,Mensal,Desconhecido
+255,20,2,15,79.9,Feminino,Trimestral,Sim
+256,37,3,29,149.9,Feminino,Mensal,Desconhecido
+257,53,6,8,99.9,Masculino,Mensal,Sim
+258,36,4,19,99.9,Masculino,Anual,Não
+259,43,3,28,79.9,Não Informado,Mensal,Desconhecido
+260,20,3,27,99.9,Feminino,Trimestral,Desconhecido
+261,36,3,4,129.9,Masculino,Anual,Não
+262,37,3,15,99.9,Feminino,Anual,Sim
+263,49,5,35,99.9,Feminino,Mensal,Sim
+264,24,3,0,99.9,Feminino,Anual,Sim
+265,58,3,1,99.9,Feminino,Anual,Sim
+266,50,4,3,79.9,Masculino,Anual,Desconhecido
+267,57,5,24,99.9,Masculino,Trimestral,Não
+268,56,3,27,149.9,Não Informado,Mensal,Desconhecido
+269,35,3,0,99.9,Feminino,Trimestral,Desconhecido
+270,57,3,34,129.9,Masculino,Não Informado,Desconhecido
+271,18,3,29,129.9,Feminino,Não Informado,Sim
+272,28,3,24,99.9,Não Informado,Mensal,Sim
+273,45,3,24,129.9,Feminino,Anual,Sim
+274,42,1,4,99.9,Masculino,Mensal,Sim
+275,42,3,3,129.9,Feminino,Anual,Desconhecido
+276,40,3,34,79.9,Masculino,Não Informado,Sim
+277,48,2,23,129.9,Masculino,Mensal,Sim
+278,47,3,23,149.9,Feminino,Mensal,Sim
+279,59,3,5,79.9,Masculino,Anual,Desconhecido
+280,52,3,31,99.9,Feminino,Anual,Não
+281,24,3,6,149.9,Masculino,Trimestral,Sim
+282,33,2,0,99.9,Não Informado,Anual,Sim
+283,43,5,10,99.9,Masculino,Mensal,Sim
+284,42,6,7,99.9,Feminino,Mensal,Desconhecido
+285,42,3,21,149.9,Masculino,Não Informado,Desconhecido
+286,19,6,20,149.9,Masculino,Anual,Desconhecido
+287,18,3,3,149.9,Feminino,Anual,Não
+288,42,1,22,79.9,Feminino,Mensal,Não
+289,29,2,4,99.9,Feminino,Trimestral,Sim
+290,22,4,28,79.9,Feminino,Anual,Não
+291,54,2,12,99.9,Não Informado,Anual,Sim
+292,49,3,0,99.9,Masculino,Anual,Sim
+293,26,3,5,129.9,Masculino,Anual,Desconhecido
+294,58,3,13,99.9,Não Informado,Mensal,Sim
+295,52,3,23,99.9,Feminino,Mensal,Não
+296,36,3,30,79.9,Não Informado,Anual,Sim
+297,42,3,0,149.9,Masculino,Anual,Não
+298,33,4,25,79.9,Não Informado,Não Informado,Sim
+299,20,4,27,149.9,Masculino,Anual,Sim
+300,37,3,14,99.9,Não Informado,Trimestral,Não
+301,41,6,0,99.9,Masculino,Anual,Desconhecido
+302,50,3,16,99.9,Masculino,Anual,Sim
+303,41,3,22,99.9,Masculino,Mensal,Sim
+304,28,1,21,79.9,Feminino,Não Informado,Desconhecido
+305,42,3,21,149.9,Feminino,Mensal,Não
+306,25,3,8,99.9,Masculino,Mensal,Não
+307,53,5,16,99.9,Masculino,Anual,Não
+308,55,1,31,99.9,Feminino,Anual,Sim
+309,57,6,10,99.9,Masculino,Mensal,Desconhecido
+310,37,2,32,99.9,Masculino,Anual,Sim
+311,52,2,34,149.9,Não Informado,Mensal,Desconhecido
+312,42,1,9,99.9,Feminino,Trimestral,Sim
+313,42,3,17,79.9,Masculino,Não Informado,Não
+314,52,5,11,99.9,Feminino,Anual,Desconhecido
+315,42,3,32,79.9,Masculino,Anual,Sim
+316,46,3,10,99.9,Feminino,Trimestral,Sim
+317,35,6,22,99.9,Feminino,Anual,Sim
+318,63,3,17,99.9,Não Informado,Mensal,Não
+319,35,4,4,79.9,Feminino,Mensal,Não
+320,19,4,25,129.9,Masculino,Trimestral,Sim
+321,52,3,21,149.9,Feminino,Não Informado,Sim
+322,33,5,0,149.9,Masculino,Anual,Não
+323,58,5,1,129.9,Masculino,Mensal,Desconhecido
+324,53,2,25,99.9,Masculino,Anual,Não
+325,50,3,0,99.9,Masculino,Anual,Sim
+326,21,6,17,149.9,Feminino,Mensal,Desconhecido
+327,50,3,24,129.9,Masculino,Trimestral,Desconhecido
+328,31,6,2,99.9,Masculino,Trimestral,Sim
+329,38,4,15,129.9,Feminino,Não Informado,Desconhecido
+330,42,4,32,99.9,Masculino,Mensal,Sim
+331,37,1,6,99.9,Não Informado,Mensal,Sim
+332,25,3,1,79.9,Feminino,Mensal,Desconhecido
+333,24,5,23,149.9,Feminino,Anual,Sim
+334,20,3,17,79.9,Masculino,Mensal,Desconhecido
+335,34,6,34,129.9,Masculino,Trimestral,Desconhecido
+336,50,4,29,99.9,Masculino,Mensal,Sim
+337,42,3,9,99.9,Masculino,Anual,Desconhecido
+338,29,2,13,99.9,Não Informado,Não Informado,Não
+339,42,3,6,99.9,Masculino,Anual,Sim
+340,39,3,6,99.9,Feminino,Não Informado,Não
+341,39,3,20,99.9,Feminino,Anual,Sim
+342,63,3,3,129.9,Feminino,Anual,Não
+343,47,1,17,99.9,Feminino,Mensal,Não
+344,55,3,12,99.9,Masculino,Mensal,Desconhecido
+345,55,4,1,99.9,Masculino,Anual,Não
+346,62,2,17,99.9,Não Informado,Mensal,Sim
+347,42,3,3,79.9,Masculino,Anual,Sim
+348,25,3,26,129.9,Feminino,Mensal,Sim
+349,44,5,15,99.9,Masculino,Anual,Sim
+350,44,1,0,79.9,Masculino,Não Informado,Desconhecido
+351,51,5,32,149.9,Feminino,Anual,Não
+352,38,2,32,129.9,Feminino,Não Informado,Não
+353,47,3,4,99.9,Feminino,Mensal,Desconhecido
+354,50,1,18,129.9,Feminino,Mensal,Não
+355,45,3,19,149.9,Não Informado,Mensal,Não
+356,64,4,35,149.9,Masculino,Trimestral,Não
+357,50,3,14,149.9,Masculino,Mensal,Desconhecido
+358,22,1,33,99.9,Não Informado,Não Informado,Sim
+359,42,5,14,99.9,Masculino,Mensal,Não
+360,36,2,34,129.9,Masculino,Mensal,Desconhecido
+361,21,3,4,99.9,Feminino,Mensal,Desconhecido
+362,52,4,24,99.9,Não Informado,Mensal,Desconhecido
+363,42,3,29,99.9,Masculino,Mensal,Desconhecido
+364,34,3,19,149.9,Masculino,Anual,Sim
+365,61,3,6,99.9,Masculino,Trimestral,Não
+366,45,4,33,99.9,Feminino,Mensal,Desconhecido
+367,47,2,19,79.9,Feminino,Não Informado,Sim
+368,46,3,1,99.9,Masculino,Anual,Desconhecido
+369,63,1,5,99.9,Masculino,Mensal,Sim
+370,23,3,27,99.9,Masculino,Mensal,Sim
+371,52,2,16,149.9,Masculino,Trimestral,Sim
+372,58,1,6,79.9,Feminino,Não Informado,Desconhecido
+373,54,3,13,149.9,Masculino,Anual,Sim
+374,41,3,35,79.9,Feminino,Anual,Não
+375,46,6,19,99.9,Masculino,Mensal,Não
+376,42,5,12,99.9,Feminino,Mensal,Não
+377,63,3,16,79.9,Masculino,Não Informado,Não
+378,48,4,10,79.9,Não Informado,Anual,Sim
+379,52,2,25,79.9,Feminino,Mensal,Desconhecido
+380,50,3,20,99.9,Feminino,Mensal,Sim
+381,38,3,31,99.9,Feminino,Não Informado,Sim
+382,49,1,4,99.9,Feminino,Mensal,Sim
+383,40,1,23,99.9,Masculino,Mensal,Sim
+384,50,2,2,79.9,Feminino,Mensal,Desconhecido
+385,20,3,22,99.9,Feminino,Mensal,Não
+386,35,3,0,99.9,Feminino,Anual,Desconhecido
+387,42,6,8,129.9,Masculino,Mensal,Não
+388,59,5,7,99.9,Não Informado,Anual,Sim
+389,48,3,14,99.9,Feminino,Anual,Não
+390,20,3,3,79.9,Masculino,Mensal,Desconhecido
+391,57,3,16,79.9,Masculino,Trimestral,Desconhecido
+392,63,3,19,99.9,Não Informado,Anual,Desconhecido
+393,41,6,18,99.9,Não Informado,Mensal,Desconhecido
+394,42,6,16,99.9,Masculino,Anual,Desconhecido
+395,49,2,8,79.9,Feminino,Não Informado,Sim
+396,64,3,33,99.9,Feminino,Não Informado,Sim
+397,39,3,12,79.9,Masculino,Anual,Sim
+398,40,3,11,99.9,Feminino,Não Informado,Desconhecido
+399,19,5,5,99.9,Feminino,Trimestral,Sim
+400,44,4,27,99.9,Feminino,Não Informado,Desconhecido
+401,59,2,12,129.9,Masculino,Mensal,Sim
+402,19,3,17,99.9,Não Informado,Mensal,Não
+403,43,4,6,99.9,Não Informado,Anual,Sim
+404,34,4,33,99.9,Feminino,Mensal,Sim
+405,57,3,5,99.9,Feminino,Trimestral,Não
+406,50,3,28,99.9,Não Informado,Anual,Sim
+407,26,3,14,129.9,Masculino,Trimestral,Não
+408,60,6,5,99.9,Masculino,Mensal,Desconhecido
+409,42,3,33,79.9,Masculino,Não Informado,Sim
+410,56,2,19,99.9,Não Informado,Não Informado,Não
+411,46,1,22,129.9,Masculino,Mensal,Sim
+412,59,2,5,149.9,Não Informado,Anual,Não
+413,43,3,2,99.9,Masculino,Mensal,Desconhecido
+414,52,5,30,99.9,Não Informado,Anual,Desconhecido
+415,42,6,4,99.9,Masculino,Mensal,Não
+416,42,1,33,99.9,Feminino,Anual,Não
+417,41,3,13,79.9,Masculino,Trimestral,Desconhecido
+418,30,5,20,79.9,Não Informado,Anual,Sim
+419,24,3,7,99.9,Masculino,Anual,Desconhecido
+420,53,4,15,99.9,Masculino,Mensal,Sim
+421,62,3,23,99.9,Masculino,Mensal,Não
+422,37,2,14,99.9,Masculino,Mensal,Desconhecido
+423,18,2,23,149.9,Feminino,Mensal,Desconhecido
+424,25,3,19,99.9,Não Informado,Trimestral,Desconhecido
+425,63,3,29,99.9,Feminino,Anual,Não
+426,33,3,20,129.9,Masculino,Não Informado,Sim
+427,31,3,29,99.9,Feminino,Mensal,Não
+428,29,3,24,99.9,Feminino,Trimestral,Sim
+429,42,3,18,149.9,Masculino,Trimestral,Sim
+430,40,5,10,79.9,Feminino,Não Informado,Sim
+431,32,6,8,79.9,Feminino,Não Informado,Sim
+432,45,5,26,99.9,Masculino,Mensal,Não
+433,51,3,29,99.9,Feminino,Mensal,Desconhecido
+434,19,2,10,99.9,Masculino,Não Informado,Sim
+435,49,2,17,149.9,Feminino,Mensal,Desconhecido
+436,40,2,2,129.9,Não Informado,Trimestral,Sim
+437,39,3,6,129.9,Não Informado,Anual,Sim
+438,42,2,5,149.9,Feminino,Mensal,Desconhecido
+439,42,3,28,129.9,Não Informado,Mensal,Não
+440,39,3,5,79.9,Feminino,Não Informado,Sim
+441,39,6,18,129.9,Não Informado,Anual,Sim
+442,42,3,26,129.9,Masculino,Anual,Não
+443,59,6,20,149.9,Não Informado,Anual,Desconhecido
+444,23,3,27,149.9,Masculino,Mensal,Desconhecido
+445,32,2,12,129.9,Masculino,Mensal,Sim
+446,60,3,7,99.9,Masculino,Anual,Sim
+447,54,3,3,149.9,Masculino,Anual,Sim
+448,50,5,10,99.9,Feminino,Mensal,Desconhecido
+449,25,4,34,99.9,Masculino,Anual,Desconhecido
+450,61,3,25,79.9,Feminino,Anual,Sim
+451,61,3,35,129.9,Feminino,Anual,Sim
+452,22,3,16,99.9,Feminino,Trimestral,Desconhecido
+453,56,3,2,79.9,Masculino,Não Informado,Não
+454,21,3,24,129.9,Não Informado,Não Informado,Sim
+455,23,3,10,149.9,Masculino,Mensal,Desconhecido
+456,62,3,22,99.9,Feminino,Anual,Sim
+457,49,3,26,99.9,Masculino,Trimestral,Não
+458,47,4,27,99.9,Feminino,Trimestral,Desconhecido
+459,64,2,29,99.9,Não Informado,Anual,Não
+460,52,3,20,99.9,Feminino,Anual,Desconhecido
+461,57,3,27,99.9,Masculino,Trimestral,Sim
+462,33,3,20,149.9,Não Informado,Anual,Não
+463,30,3,19,129.9,Não Informado,Anual,Sim
+464,42,3,20,149.9,Feminino,Mensal,Sim
+465,59,1,35,99.9,Feminino,Anual,Sim
+466,47,3,2,149.9,Masculino,Trimestral,Sim
+467,36,5,30,99.9,Masculino,Trimestral,Sim
+468,34,3,34,99.9,Feminino,Anual,Desconhecido
+469,36,3,22,149.9,Feminino,Anual,Sim
+470,45,6,3,99.9,Masculino,Anual,Não
+471,43,3,6,99.9,Feminino,Não Informado,Sim
+472,54,2,15,129.9,Masculino,Trimestral,Sim
+473,43,1,27,99.9,Feminino,Mensal,Sim
+474,40,4,10,129.9,Masculino,Não Informado,Desconhecido
+475,26,4,9,79.9,Feminino,Anual,Desconhecido
+476,29,4,33,99.9,Feminino,Anual,Sim
+477,18,3,32,99.9,Feminino,Anual,Não
+478,18,4,6,149.9,Feminino,Anual,Sim
+479,64,2,0,129.9,Masculino,Não Informado,Desconhecido
+480,51,3,2,99.9,Feminino,Trimestral,Sim
+481,49,4,29,99.9,Feminino,Anual,Desconhecido
+482,42,3,4,79.9,Masculino,Anual,Sim
+483,42,3,1,129.9,Feminino,Trimestral,Não
+484,57,3,19,99.9,Não Informado,Mensal,Sim
+485,62,2,26,99.9,Masculino,Anual,Não
+486,18,3,25,99.9,Feminino,Não Informado,Não
+487,33,1,10,99.9,Masculino,Mensal,Sim
+488,56,3,15,99.9,Masculino,Mensal,Não
+489,22,3,22,99.9,Feminino,Mensal,Sim
+490,39,3,21,99.9,Masculino,Anual,Sim
+491,46,6,22,99.9,Feminino,Anual,Sim
+492,20,3,0,149.9,Masculino,Mensal,Não
+493,29,5,34,99.9,Masculino,Mensal,Não
+494,43,3,30,129.9,Não Informado,Não Informado,Sim
+495,33,2,25,99.9,Masculino,Trimestral,Sim
+496,42,3,28,99.9,Feminino,Anual,Não
+497,54,3,1,99.9,Feminino,Mensal,Não
+498,39,5,4,99.9,Masculino,Anual,Sim
+499,46,3,7,99.9,Feminino,Mensal,Desconhecido
+500,31,4,9,99.9,Feminino,Mensal,Sim
+501,45,2,0,99.9,Feminino,Anual,Sim
+502,22,5,19,99.9,Feminino,Mensal,Sim
+503,64,3,1,149.9,Masculino,Anual,Sim
+504,42,3,10,149.9,Masculino,Anual,Não
+505,47,2,0,99.9,Feminino,Anual,Sim
+506,63,3,9,99.9,Não Informado,Não Informado,Desconhecido
+507,22,6,32,99.9,Masculino,Não Informado,Sim
+508,29,6,32,99.9,Masculino,Mensal,Sim
+509,33,3,6,99.9,Feminino,Anual,Sim
+510,43,5,17,79.9,Feminino,Anual,Não
+511,43,2,10,99.9,Masculino,Mensal,Sim
+512,42,5,27,99.9,Feminino,Trimestral,Desconhecido
+513,38,1,35,149.9,Feminino,Anual,Sim
+514,56,3,21,99.9,Masculino,Não Informado,Sim
+515,53,1,25,129.9,Feminino,Não Informado,Sim
+516,50,6,28,129.9,Feminino,Anual,Desconhecido
+517,47,3,15,99.9,Masculino,Não Informado,Não
+518,54,3,4,129.9,Masculino,Anual,Sim
+519,40,3,29,129.9,Masculino,Mensal,Não
+520,27,6,9,79.9,Feminino,Mensal,Sim
+521,22,5,27,149.9,Feminino,Mensal,Não
+522,53,5,26,149.9,Feminino,Mensal,Sim
+523,51,5,19,79.9,Não Informado,Mensal,Sim
+524,48,3,28,79.9,Masculino,Mensal,Desconhecido
+525,27,1,17,129.9,Feminino,Anual,Sim
+526,36,3,20,99.9,Feminino,Mensal,Sim
+527,49,5,23,99.9,Masculino,Mensal,Não
+528,18,3,32,99.9,Masculino,Mensal,Sim
+529,22,3,33,129.9,Masculino,Trimestral,Sim
+530,62,2,5,99.9,Não Informado,Anual,Sim
+531,21,3,34,79.9,Feminino,Anual,Não
+532,33,3,11,149.9,Masculino,Mensal,Sim
+533,41,3,3,99.9,Feminino,Trimestral,Sim
+534,33,3,33,129.9,Feminino,Anual,Não
+535,19,2,11,99.9,Masculino,Anual,Desconhecido
+536,42,3,16,129.9,Masculino,Mensal,Desconhecido
+537,45,2,18,99.9,Masculino,Mensal,Não
+538,49,3,30,129.9,Não Informado,Mensal,Não
+539,44,3,10,79.9,Feminino,Trimestral,Sim
+540,37,3,18,149.9,Masculino,Anual,Sim
+541,41,5,19,149.9,Masculino,Mensal,Sim
+542,29,3,0,99.9,Feminino,Mensal,Não
+543,42,3,13,79.9,Masculino,Mensal,Sim
+544,52,3,3,99.9,Feminino,Anual,Não
+545,50,3,10,79.9,Feminino,Mensal,Não
+546,50,3,1,129.9,Feminino,Trimestral,Sim
+547,42,3,27,79.9,Feminino,Anual,Sim
+548,60,6,8,79.9,Feminino,Mensal,Desconhecido
+549,54,4,17,99.9,Feminino,Mensal,Desconhecido
+550,29,4,9,129.9,Feminino,Anual,Não
+551,20,3,6,99.9,Masculino,Mensal,Não
+552,18,3,25,99.9,Masculino,Não Informado,Não
+553,50,5,28,149.9,Masculino,Anual,Sim
+554,57,3,33,99.9,Masculino,Trimestral,Desconhecido
+555,27,3,0,79.9,Feminino,Anual,Não
+556,60,3,9,149.9,Masculino,Trimestral,Desconhecido
+557,61,4,18,99.9,Feminino,Mensal,Desconhecido
+558,46,3,21,99.9,Masculino,Mensal,Sim
+559,30,3,2,79.9,Masculino,Não Informado,Sim
+560,29,3,0,99.9,Masculino,Anual,Desconhecido
+561,48,3,0,99.9,Masculino,Anual,Desconhecido
+562,63,4,15,99.9,Feminino,Mensal,Desconhecido
+563,19,2,28,79.9,Masculino,Não Informado,Desconhecido
+564,42,6,18,99.9,Masculino,Mensal,Sim
+565,42,6,34,99.9,Não Informado,Mensal,Sim
+566,52,3,22,99.9,Masculino,Trimestral,Sim
+567,40,6,11,79.9,Feminino,Anual,Não
+568,34,2,13,79.9,Feminino,Mensal,Desconhecido
+569,43,3,4,99.9,Não Informado,Trimestral,Sim
+570,25,3,22,129.9,Não Informado,Mensal,Desconhecido
+571,46,2,7,149.9,Feminino,Não Informado,Sim
+572,43,3,24,99.9,Feminino,Anual,Sim
+573,27,3,4,99.9,Masculino,Mensal,Desconhecido
+574,43,4,28,129.9,Masculino,Mensal,Sim
+575,51,3,15,129.9,Feminino,Trimestral,Desconhecido
+576,42,3,1,129.9,Feminino,Anual,Sim
+577,58,6,3,99.9,Não Informado,Não Informado,Desconhecido
+578,24,3,14,99.9,Feminino,Trimestral,Desconhecido
+579,21,4,1,99.9,Masculino,Anual,Não
+580,42,3,21,99.9,Masculino,Mensal,Desconhecido
+581,62,3,29,79.9,Feminino,Não Informado,Não
+582,28,6,5,99.9,Masculino,Mensal,Sim
+583,46,6,10,99.9,Masculino,Anual,Sim
+584,53,3,28,149.9,Feminino,Não Informado,Desconhecido
+585,42,3,21,79.9,Masculino,Anual,Não
+586,38,1,7,99.9,Masculino,Anual,Sim
+587,53,1,3,99.9,Masculino,Mensal,Não
+588,27,1,20,99.9,Feminino,Anual,Sim
+589,54,3,19,129.9,Masculino,Trimestral,Desconhecido
+590,26,3,35,129.9,Feminino,Mensal,Sim
+591,41,3,4,79.9,Feminino,Mensal,Sim
+592,52,1,5,129.9,Masculino,Trimestral,Desconhecido
+593,42,4,1,99.9,Masculino,Não Informado,Não
+594,52,2,4,129.9,Masculino,Mensal,Sim
+595,42,3,12,99.9,Masculino,Anual,Não
+596,53,3,27,129.9,Masculino,Anual,Sim
+597,35,3,23,99.9,Masculino,Mensal,Sim
+598,42,3,25,99.9,Masculino,Anual,Sim
+599,56,3,21,79.9,Masculino,Mensal,Sim
+600,49,2,24,149.9,Feminino,Anual,Sim
+601,41,3,25,129.9,Masculino,Anual,Não
+602,40,6,32,99.9,Não Informado,Anual,Sim
+603,49,1,32,149.9,Masculino,Trimestral,Desconhecido
+604,54,3,5,149.9,Masculino,Anual,Sim
+605,29,3,0,99.9,Feminino,Não Informado,Desconhecido
+606,42,1,16,149.9,Masculino,Mensal,Sim
+607,30,2,33,99.9,Feminino,Trimestral,Não
+608,40,3,21,99.9,Feminino,Não Informado,Desconhecido
+609,42,1,9,99.9,Masculino,Anual,Sim
+610,52,2,6,129.9,Feminino,Anual,Desconhecido
+611,58,5,35,129.9,Feminino,Mensal,Desconhecido
+612,47,3,22,129.9,Feminino,Trimestral,Não
+613,34,3,5,99.9,Feminino,Não Informado,Não
+614,42,6,23,149.9,Masculino,Não Informado,Desconhecido
+615,37,2,17,149.9,Masculino,Mensal,Desconhecido
+616,42,3,12,99.9,Feminino,Anual,Desconhecido
+617,42,5,23,99.9,Masculino,Mensal,Desconhecido
+618,39,4,16,129.9,Masculino,Não Informado,Sim
+619,30,1,3,79.9,Masculino,Mensal,Desconhecido
+620,36,5,30,99.9,Masculino,Trimestral,Sim
+621,42,2,22,79.9,Masculino,Mensal,Não
+622,53,3,9,149.9,Feminino,Não Informado,Não
+623,29,1,29,99.9,Masculino,Anual,Sim
+624,58,3,0,99.9,Não Informado,Não Informado,Sim
+625,36,3,23,99.9,Masculino,Anual,Desconhecido
+626,29,2,13,149.9,Não Informado,Mensal,Desconhecido
+627,26,3,32,149.9,Feminino,Anual,Sim
+628,24,6,23,99.9,Feminino,Anual,Desconhecido
+629,45,3,17,99.9,Masculino,Anual,Não
+630,31,4,21,149.9,Não Informado,Anual,Desconhecido
+631,48,4,2,99.9,Masculino,Mensal,Desconhecido
+632,36,3,0,99.9,Masculino,Mensal,Desconhecido
+633,64,3,6,99.9,Não Informado,Não Informado,Sim
+634,33,6,18,99.9,Masculino,Não Informado,Sim
+635,22,3,30,99.9,Feminino,Mensal,Não
+636,52,3,22,149.9,Feminino,Anual,Sim
+637,29,5,33,149.9,Masculino,Mensal,Sim
+638,42,4,30,99.9,Feminino,Anual,Não
+639,38,5,17,99.9,Masculino,Anual,Desconhecido
+640,53,1,32,99.9,Feminino,Trimestral,Desconhecido
+641,40,3,14,129.9,Não Informado,Não Informado,Não
+642,33,2,10,149.9,Masculino,Anual,Desconhecido
+643,56,6,0,99.9,Feminino,Anual,Não
+644,62,3,34,149.9,Masculino,Trimestral,Sim
+645,59,4,9,129.9,Masculino,Não Informado,Não
+646,56,5,28,99.9,Feminino,Anual,Sim
+647,31,3,11,99.9,Não Informado,Anual,Não
+648,48,1,14,99.9,Feminino,Anual,Sim
+649,22,2,19,99.9,Não Informado,Mensal,Não
+650,52,2,15,129.9,Masculino,Mensal,Desconhecido
+651,40,3,28,149.9,Não Informado,Não Informado,Sim
+652,46,6,24,99.9,Feminino,Anual,Sim
+653,60,3,8,149.9,Masculino,Anual,Não
+654,28,3,9,79.9,Feminino,Não Informado,Sim
+655,35,3,33,99.9,Feminino,Não Informado,Desconhecido
+656,64,5,33,149.9,Não Informado,Mensal,Sim
+657,29,3,19,99.9,Feminino,Mensal,Não
+658,26,3,3,99.9,Não Informado,Anual,Desconhecido
+659,27,3,10,99.9,Masculino,Anual,Não
+660,61,6,1,99.9,Não Informado,Não Informado,Sim
+661,34,1,29,99.9,Masculino,Anual,Desconhecido
+662,55,3,34,149.9,Masculino,Mensal,Desconhecido
+663,24,4,13,99.9,Feminino,Anual,Sim
+664,63,6,1,99.9,Masculino,Não Informado,Desconhecido
+665,30,3,34,129.9,Não Informado,Anual,Desconhecido
+666,57,4,29,99.9,Masculino,Mensal,Sim
+667,59,3,13,99.9,Feminino,Mensal,Desconhecido
+668,26,3,29,129.9,Não Informado,Anual,Não
+669,42,3,24,99.9,Feminino,Mensal,Sim
+670,44,3,26,99.9,Feminino,Mensal,Sim
+671,19,2,17,99.9,Não Informado,Anual,Não
+672,22,3,7,149.9,Masculino,Mensal,Desconhecido
+673,46,1,13,99.9,Feminino,Trimestral,Desconhecido
+674,54,2,5,149.9,Masculino,Mensal,Não
+675,55,3,26,149.9,Feminino,Mensal,Sim
+676,36,3,3,149.9,Não Informado,Mensal,Sim
+677,25,5,7,79.9,Masculino,Trimestral,Sim
+678,42,4,1,129.9,Feminino,Trimestral,Desconhecido
+679,62,3,17,129.9,Não Informado,Anual,Não
+680,18,1,25,99.9,Masculino,Não Informado,Sim
+681,39,3,3,99.9,Feminino,Mensal,Não
+682,34,3,15,149.9,Feminino,Anual,Desconhecido
+683,24,5,29,79.9,Masculino,Mensal,Desconhecido
+684,42,3,32,149.9,Feminino,Não Informado,Sim
+685,62,3,26,79.9,Masculino,Trimestral,Não
+686,21,3,16,149.9,Masculino,Não Informado,Sim
+687,53,1,25,99.9,Masculino,Trimestral,Desconhecido
+688,23,4,28,99.9,Feminino,Não Informado,Sim
+689,48,3,9,99.9,Não Informado,Anual,Sim
+690,36,3,1,149.9,Não Informado,Anual,Desconhecido
+691,61,2,29,99.9,Feminino,Anual,Sim
+692,56,3,22,129.9,Não Informado,Mensal,Não
+693,44,3,16,99.9,Não Informado,Anual,Não
+694,27,5,7,99.9,Masculino,Mensal,Desconhecido
+695,43,3,14,99.9,Feminino,Mensal,Sim
+696,36,2,29,149.9,Masculino,Não Informado,Não
+697,56,1,19,99.9,Feminino,Mensal,Não
+698,20,5,19,149.9,Masculino,Anual,Desconhecido
+699,62,4,2,99.9,Masculino,Trimestral,Não
+700,30,3,15,99.9,Feminino,Não Informado,Sim
+701,42,4,3,99.9,Masculino,Mensal,Não
+702,45,3,11,79.9,Masculino,Não Informado,Sim
+703,37,4,30,99.9,Feminino,Não Informado,Desconhecido
+704,45,3,18,149.9,Feminino,Não Informado,Sim
+705,25,4,2,129.9,Feminino,Trimestral,Não
+706,58,2,32,99.9,Feminino,Anual,Sim
+707,56,6,8,99.9,Não Informado,Não Informado,Não
+708,18,5,22,129.9,Masculino,Mensal,Desconhecido
+709,20,3,6,79.9,Feminino,Anual,Sim
+710,30,1,12,99.9,Feminino,Trimestral,Não
+711,45,3,0,99.9,Feminino,Mensal,Não
+712,42,3,15,129.9,Masculino,Trimestral,Desconhecido
+713,42,3,28,99.9,Não Informado,Mensal,Sim
+714,50,3,18,99.9,Masculino,Trimestral,Sim
+715,55,5,2,129.9,Masculino,Mensal,Não
+716,23,3,13,149.9,Feminino,Não Informado,Sim
+717,61,4,15,99.9,Masculino,Anual,Não
+718,62,4,20,99.9,Masculino,Mensal,Sim
+719,49,3,29,99.9,Não Informado,Mensal,Não
+720,62,3,29,149.9,Feminino,Mensal,Sim
+721,64,1,3,79.9,Feminino,Mensal,Não
+722,38,5,19,99.9,Masculino,Mensal,Desconhecido
+723,33,4,3,99.9,Feminino,Anual,Não
+724,38,6,14,129.9,Masculino,Não Informado,Sim
+725,28,2,4,79.9,Masculino,Mensal,Sim
+726,54,2,11,129.9,Feminino,Anual,Desconhecido
+727,53,3,31,99.9,Masculino,Não Informado,Não
+728,52,1,32,149.9,Feminino,Mensal,Sim
+729,36,2,27,99.9,Masculino,Não Informado,Desconhecido
+730,37,3,30,99.9,Feminino,Não Informado,Sim
+731,35,3,2,149.9,Não Informado,Não Informado,Sim
+732,64,4,9,79.9,Masculino,Anual,Sim
+733,58,4,28,79.9,Feminino,Anual,Sim
+734,42,6,31,129.9,Feminino,Trimestral,Desconhecido
+735,31,3,34,149.9,Masculino,Trimestral,Não
+736,32,2,15,79.9,Não Informado,Mensal,Desconhecido
+737,48,3,25,149.9,Não Informado,Não Informado,Sim
+738,18,3,0,99.9,Feminino,Mensal,Sim
+739,20,2,8,99.9,Masculino,Anual,Sim
+740,33,1,9,99.9,Masculino,Anual,Não
+741,40,3,0,99.9,Feminino,Mensal,Sim
+742,28,2,32,149.9,Masculino,Anual,Desconhecido
+743,29,3,17,149.9,Masculino,Mensal,Sim
+744,27,2,35,129.9,Masculino,Anual,Sim
+745,49,1,0,99.9,Feminino,Mensal,Sim
+746,33,3,19,129.9,Feminino,Anual,Não
+747,25,5,29,99.9,Feminino,Anual,Desconhecido
+748,55,3,7,129.9,Feminino,Anual,Desconhecido
+749,29,3,28,129.9,Feminino,Anual,Desconhecido
+750,41,3,9,99.9,Feminino,Anual,Sim
+751,45,2,28,129.9,Masculino,Anual,Sim
+752,25,4,6,149.9,Masculino,Não Informado,Sim
+753,45,6,29,129.9,Masculino,Anual,Não
+754,53,4,17,99.9,Masculino,Mensal,Sim
+755,43,3,16,129.9,Feminino,Anual,Sim
+756,25,4,23,79.9,Não Informado,Anual,Não
+757,42,3,31,99.9,Masculino,Não Informado,Desconhecido
+758,45,4,3,99.9,Não Informado,Anual,Desconhecido
+759,45,3,21,79.9,Masculino,Trimestral,Sim
+760,54,5,26,99.9,Masculino,Não Informado,Sim
+761,58,2,0,149.9,Feminino,Mensal,Sim
+762,53,4,0,99.9,Feminino,Anual,Desconhecido
+763,44,1,22,99.9,Masculino,Trimestral,Sim
+764,34,5,12,149.9,Feminino,Trimestral,Sim
+765,26,5,13,99.9,Masculino,Anual,Sim
+766,50,4,11,149.9,Masculino,Trimestral,Sim
+767,37,5,16,79.9,Masculino,Mensal,Desconhecido
+768,30,6,8,99.9,Masculino,Mensal,Desconhecido
+769,45,4,2,99.9,Feminino,Mensal,Não
+770,42,3,30,149.9,Feminino,Mensal,Sim
+771,46,3,30,99.9,Não Informado,Não Informado,Desconhecido
+772,30,3,12,79.9,Não Informado,Trimestral,Não
+773,63,3,10,99.9,Feminino,Mensal,Desconhecido
+774,52,3,11,79.9,Masculino,Anual,Sim
+775,23,5,15,99.9,Feminino,Mensal,Sim
+776,35,3,16,99.9,Masculino,Trimestral,Desconhecido
+777,42,2,17,99.9,Feminino,Mensal,Desconhecido
+778,22,2,26,99.9,Masculino,Trimestral,Sim
+779,64,3,2,99.9,Não Informado,Anual,Desconhecido
+780,42,3,12,99.9,Feminino,Mensal,Desconhecido
+781,19,5,26,79.9,Feminino,Anual,Desconhecido
+782,27,6,23,149.9,Masculino,Não Informado,Não
+783,47,3,18,99.9,Feminino,Não Informado,Não
+784,42,3,32,129.9,Masculino,Trimestral,Não
+785,62,5,3,129.9,Não Informado,Anual,Não
+786,22,3,3,79.9,Feminino,Mensal,Não
+787,50,3,30,99.9,Masculino,Anual,Desconhecido
+788,18,6,1,99.9,Masculino,Anual,Desconhecido
+789,35,3,30,79.9,Masculino,Mensal,Não
+790,49,2,32,99.9,Feminino,Anual,Sim
+791,64,1,28,149.9,Feminino,Anual,Desconhecido
+792,42,3,21,79.9,Masculino,Anual,Não
+793,28,2,13,149.9,Feminino,Anual,Desconhecido
+794,38,4,27,99.9,Masculino,Anual,Desconhecido
+795,43,1,0,79.9,Feminino,Anual,Desconhecido
+796,42,2,7,99.9,Masculino,Anual,Sim
+797,39,3,22,79.9,Masculino,Não Informado,Não
+798,44,6,10,99.9,Feminino,Mensal,Desconhecido
+799,42,2,15,149.9,Masculino,Anual,Sim
+800,30,3,15,149.9,Feminino,Anual,Sim
+801,50,3,4,99.9,Masculino,Não Informado,Não
+802,51,3,32,79.9,Masculino,Anual,Sim
+803,58,3,23,129.9,Feminino,Trimestral,Não
+804,52,3,6,149.9,Não Informado,Trimestral,Desconhecido
+805,18,3,24,149.9,Não Informado,Anual,Sim
+806,38,3,20,99.9,Masculino,Não Informado,Sim
+807,42,3,0,129.9,Masculino,Não Informado,Sim
+808,23,2,20,99.9,Masculino,Anual,Não
+809,45,5,12,79.9,Feminino,Anual,Não
+810,34,2,33,99.9,Feminino,Não Informado,Desconhecido
+811,22,4,28,99.9,Masculino,Anual,Desconhecido
+812,48,6,8,99.9,Masculino,Não Informado,Não
+813,22,1,1,149.9,Masculino,Mensal,Sim
+814,55,5,0,99.9,Feminino,Não Informado,Sim
+815,20,5,22,149.9,Masculino,Trimestral,Não
+816,40,2,6,149.9,Feminino,Anual,Não
+817,54,5,21,99.9,Feminino,Não Informado,Não
+818,54,3,32,99.9,Feminino,Não Informado,Desconhecido
+819,27,3,35,99.9,Masculino,Anual,Sim
+820,27,4,15,99.9,Masculino,Mensal,Desconhecido
+821,36,1,5,99.9,Masculino,Mensal,Desconhecido
+822,34,3,6,99.9,Feminino,Anual,Sim
+823,38,3,25,99.9,Masculino,Mensal,Sim
+824,31,2,29,99.9,Masculino,Anual,Não
+825,26,3,7,99.9,Não Informado,Anual,Não
+826,63,3,13,99.9,Masculino,Mensal,Sim
+827,18,2,18,149.9,Masculino,Mensal,Não
+828,42,2,2,99.9,Feminino,Anual,Não
+829,62,1,8,99.9,Feminino,Anual,Sim
+830,30,3,11,149.9,Masculino,Anual,Sim
+831,21,3,33,99.9,Feminino,Mensal,Não
+832,18,3,27,149.9,Masculino,Anual,Sim
+833,42,3,20,99.9,Masculino,Anual,Não
+834,57,6,12,99.9,Masculino,Anual,Sim
+835,49,6,31,99.9,Masculino,Mensal,Desconhecido
+836,51,2,27,149.9,Feminino,Trimestral,Sim
+837,45,3,32,79.9,Masculino,Mensal,Sim
+838,48,3,10,79.9,Masculino,Anual,Sim
+839,25,3,3,99.9,Masculino,Trimestral,Não
+840,56,4,27,149.9,Masculino,Anual,Sim
+841,43,3,35,149.9,Feminino,Anual,Sim
+842,51,4,31,99.9,Feminino,Anual,Não
+843,20,3,15,99.9,Feminino,Mensal,Não
+844,42,3,16,129.9,Masculino,Não Informado,Sim
+845,29,4,13,99.9,Não Informado,Anual,Sim
+846,18,3,35,129.9,Masculino,Mensal,Sim
+847,61,3,11,129.9,Masculino,Anual,Não
+848,22,3,21,99.9,Masculino,Anual,Desconhecido
+849,47,2,11,149.9,Masculino,Mensal,Não
+850,47,1,30,99.9,Feminino,Trimestral,Desconhecido
+851,34,3,35,129.9,Feminino,Mensal,Sim
+852,42,6,22,99.9,Não Informado,Anual,Desconhecido
+853,64,3,31,99.9,Feminino,Anual,Não
+854,40,1,14,99.9,Masculino,Anual,Não
+855,32,3,24,149.9,Masculino,Não Informado,Não
+856,54,5,32,79.9,Feminino,Mensal,Sim
+857,38,2,0,99.9,Feminino,Anual,Desconhecido
+858,31,3,32,99.9,Feminino,Mensal,Sim
+859,19,2,15,99.9,Masculino,Anual,Sim
+860,28,1,35,99.9,Feminino,Mensal,Sim
+861,42,2,3,149.9,Masculino,Mensal,Desconhecido
+862,56,5,16,79.9,Feminino,Mensal,Sim
+863,55,1,5,79.9,Masculino,Mensal,Sim
+864,51,3,21,99.9,Masculino,Mensal,Sim
+865,55,3,10,149.9,Masculino,Mensal,Sim
+866,42,6,19,99.9,Feminino,Mensal,Sim
+867,51,1,25,99.9,Masculino,Anual,Não
+868,35,3,4,99.9,Feminino,Anual,Sim
+869,47,5,29,129.9,Masculino,Mensal,Não
+870,32,1,19,149.9,Masculino,Mensal,Sim
+871,44,1,2,129.9,Feminino,Mensal,Sim
+872,42,3,10,99.9,Masculino,Mensal,Desconhecido
+873,51,3,25,129.9,Feminino,Anual,Não
+874,55,1,20,79.9,Masculino,Anual,Não
+875,50,6,19,99.9,Masculino,Anual,Não
+876,41,2,23,129.9,Masculino,Trimestral,Não
+877,32,3,24,79.9,Masculino,Mensal,Desconhecido
+878,47,6,11,149.9,Feminino,Trimestral,Sim
+879,59,3,34,129.9,Masculino,Não Informado,Não
+880,42,6,28,99.9,Feminino,Mensal,Sim
+881,34,5,5,99.9,Masculino,Mensal,Não
+882,22,6,5,99.9,Masculino,Anual,Sim
+883,46,4,21,99.9,Masculino,Anual,Não
+884,21,6,12,129.9,Masculino,Trimestral,Desconhecido
+885,27,3,4,149.9,Masculino,Anual,Sim
+886,34,3,20,129.9,Masculino,Anual,Desconhecido
+887,27,3,25,99.9,Masculino,Mensal,Sim
+888,34,4,14,79.9,Masculino,Anual,Sim
+889,37,4,11,99.9,Masculino,Anual,Desconhecido
+890,41,2,32,99.9,Feminino,Mensal,Desconhecido
+891,22,4,11,79.9,Feminino,Trimestral,Sim
+892,51,2,18,99.9,Não Informado,Mensal,Não
+893,23,3,27,99.9,Masculino,Anual,Sim
+894,19,3,18,99.9,Feminino,Trimestral,Sim
+895,30,5,23,99.9,Feminino,Trimestral,Sim
+896,60,3,11,149.9,Não Informado,Mensal,Sim
+897,60,6,21,129.9,Masculino,Anual,Desconhecido
+898,42,6,5,79.9,Masculino,Anual,Não
+899,28,3,23,79.9,Masculino,Anual,Sim
+900,42,3,25,149.9,Feminino,Mensal,Desconhecido
+901,64,3,10,149.9,Masculino,Não Informado,Desconhecido
+902,40,3,22,129.9,Masculino,Anual,Desconhecido
+903,33,5,19,99.9,Não Informado,Trimestral,Não
+904,48,3,1,129.9,Não Informado,Anual,Não
+905,28,3,7,99.9,Feminino,Trimestral,Não
+906,33,1,4,99.9,Feminino,Trimestral,Desconhecido
+907,25,1,1,99.9,Masculino,Anual,Não
+908,21,3,15,129.9,Masculino,Trimestral,Não
+909,57,4,12,149.9,Feminino,Trimestral,Sim
+910,21,3,22,99.9,Não Informado,Mensal,Sim
+911,42,5,22,129.9,Não Informado,Anual,Não
+912,20,3,17,79.9,Feminino,Anual,Não
+913,49,6,29,99.9,Feminino,Não Informado,Sim
+914,20,3,14,99.9,Feminino,Não Informado,Sim
+915,44,1,20,79.9,Feminino,Mensal,Sim
+916,46,6,33,79.9,Masculino,Não Informado,Sim
+917,49,1,15,99.9,Masculino,Anual,Desconhecido
+918,42,1,12,99.9,Feminino,Mensal,Sim
+919,42,3,20,149.9,Não Informado,Mensal,Não
+920,36,1,30,99.9,Feminino,Mensal,Sim
+921,38,3,3,99.9,Masculino,Mensal,Desconhecido
+922,22,3,28,129.9,Feminino,Mensal,Não
+923,35,3,26,79.9,Masculino,Trimestral,Desconhecido
+924,45,3,30,129.9,Masculino,Mensal,Não
+925,59,3,13,149.9,Masculino,Anual,Sim
+926,39,3,13,129.9,Masculino,Não Informado,Não
+927,38,1,2,99.9,Não Informado,Anual,Não
+928,23,5,0,129.9,Feminino,Não Informado,Não
+929,18,5,2,149.9,Feminino,Mensal,Não
+930,22,3,0,149.9,Masculino,Mensal,Desconhecido
+931,58,6,26,149.9,Masculino,Mensal,Sim
+932,29,3,11,99.9,Feminino,Mensal,Desconhecido
+933,43,1,8,149.9,Masculino,Não Informado,Não
+934,63,3,22,79.9,Feminino,Mensal,Não
+935,51,3,20,149.9,Não Informado,Mensal,Desconhecido
+936,42,5,8,129.9,Feminino,Anual,Não
+937,31,4,29,99.9,Masculino,Anual,Não
+938,43,3,26,129.9,Feminino,Anual,Não
+939,62,3,30,99.9,Não Informado,Trimestral,Sim
+940,44,3,17,129.9,Feminino,Mensal,Desconhecido
+941,26,2,20,99.9,Feminino,Não Informado,Não
+942,43,3,16,129.9,Não Informado,Anual,Sim
+943,64,1,7,99.9,Feminino,Anual,Desconhecido
+944,39,3,16,99.9,Masculino,Anual,Não
+945,64,3,27,149.9,Masculino,Mensal,Sim
+946,47,1,23,79.9,Feminino,Trimestral,Sim
+947,60,2,24,99.9,Feminino,Mensal,Sim
+948,42,2,9,149.9,Feminino,Mensal,Não
+949,34,3,35,149.9,Feminino,Mensal,Não
+950,43,5,20,99.9,Feminino,Mensal,Sim
+951,53,3,0,99.9,Feminino,Mensal,Sim
+952,18,2,17,99.9,Masculino,Trimestral,Desconhecido
+953,25,4,31,129.9,Masculino,Não Informado,Desconhecido
+954,42,3,8,129.9,Feminino,Anual,Não
+955,52,3,15,149.9,Feminino,Mensal,Sim
+956,32,6,31,99.9,Masculino,Mensal,Sim
+957,64,3,30,99.9,Feminino,Mensal,Não
+958,39,3,20,129.9,Feminino,Não Informado,Desconhecido
+959,31,3,12,99.9,Masculino,Anual,Sim
+960,43,3,17,129.9,Feminino,Não Informado,Não
+961,45,6,30,99.9,Feminino,Anual,Sim
+962,40,3,29,149.9,Masculino,Anual,Não
+963,31,6,19,79.9,Feminino,Anual,Sim
+964,41,4,11,149.9,Feminino,Trimestral,Sim
+965,19,4,34,129.9,Feminino,Não Informado,Desconhecido
+966,62,4,7,129.9,Não Informado,Mensal,Desconhecido
+967,43,3,34,149.9,Masculino,Anual,Sim
+968,31,3,20,99.9,Feminino,Trimestral,Não
+969,42,3,24,129.9,Feminino,Mensal,Desconhecido
+970,24,3,10,99.9,Masculino,Não Informado,Sim
+971,20,3,32,99.9,Masculino,Mensal,Desconhecido
+972,64,3,15,129.9,Feminino,Anual,Desconhecido
+973,40,4,0,129.9,Masculino,Mensal,Sim
+974,63,3,20,99.9,Feminino,Mensal,Não
+975,60,2,3,99.9,Não Informado,Anual,Não
+976,64,2,0,129.9,Masculino,Anual,Sim
+977,62,4,8,129.9,Masculino,Não Informado,Não
+978,35,3,23,99.9,Masculino,Anual,Sim
+979,55,3,11,99.9,Feminino,Não Informado,Desconhecido
+980,52,4,8,149.9,Não Informado,Não Informado,Não
+981,42,5,29,99.9,Não Informado,Não Informado,Sim
+982,32,6,30,79.9,Masculino,Anual,Sim
+983,42,3,10,99.9,Masculino,Trimestral,Sim
+984,54,2,28,149.9,Feminino,Não Informado,Não
+985,45,1,0,79.9,Não Informado,Não Informado,Não
+986,27,2,13,129.9,Feminino,Trimestral,Sim
+987,56,3,32,129.9,Feminino,Mensal,Desconhecido
+988,34,6,0,149.9,Feminino,Não Informado,Não
+989,56,3,0,99.9,Feminino,Anual,Não
+990,39,1,26,129.9,Masculino,Anual,Desconhecido
+991,43,4,22,99.9,Feminino,Anual,Não
+992,61,3,4,149.9,Masculino,Mensal,Sim
+993,42,1,31,79.9,Masculino,Mensal,Não
+994,34,3,18,149.9,Masculino,Anual,Não
+995,30,3,24,99.9,Masculino,Anual,Desconhecido
+996,37,5,23,99.9,Não Informado,Anual,Sim
+997,42,5,22,99.9,Não Informado,Trimestral,Desconhecido
+998,21,3,2,149.9,Não Informado,Mensal,Não
+999,27,5,31,129.9,Masculino,Trimestral,Não
+1000,20,3,11,129.9,Masculino,Anual,Sim
