@@ -1,4 +1,4 @@
-## 📊 Insights da Acadêmia Evolution Fitness
+## 📊 Insights da Academia Evolution Fitness
 
 ### Contexto
 Análise de churn realizado sobre uma base de 1.000 clientes da academia 
